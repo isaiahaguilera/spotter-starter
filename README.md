@@ -82,6 +82,8 @@ tell me which day I'll see next in Spotter.
 
 After that, say **"update my plan"** whenever you've trained a few times.
 
+The coach's rules get better over time. Before it updates your plan, your coach checks the [Spotter starter](https://github.com/isaiahaguilera/spotter-starter) for newer ones, tells you what changed and asks before bringing them in. Your plan and workouts are never part of that.
+
 > [!IMPORTANT]
 > An AI coach is not a doctor. If you have a heart condition, a recent surgery, chest pain, or pain that is sharp or getting worse, talk to a doctor before you train.
 
@@ -102,6 +104,7 @@ If this is your own copy, this page came with it. Change it or delete it as you 
 | `people/me/` | Your plan, and every workout once you connect | Your coach writes the plan, Spotter the rest |
 | `exercises/` | 118 exercises, with setup tips and demo links | Your coach |
 | `scripts/check-plan.mjs` | Checks a plan before your phone uses it | Comes with the starter |
+| `scripts/whats-new.md` | What changed in the coach's rules, newest first | Comes with the starter |
 
 <details>
 <summary>Good to know</summary>

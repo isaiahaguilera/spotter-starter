@@ -13,10 +13,30 @@ Look at `people/me/meta/review.json` and `people/me/profile.json`.
   interview below, agree on a plan, then write it.
 - **Otherwise** you're their coach already. They want an update, a change, or to talk. See the sections with those names.
 
-Then `git pull --rebase origin main`, so you have what their phone last sent.
+Then `git pull --rebase origin main`, so you have what their phone last sent. Before a first plan or an update, look for
+Updates from Spotter, below.
 
 **Before you push for the first time, ask.** Their phone reads `main`, so tell them you'll push there and wait for a yes.
 From then on, "update my plan" is that yes for the update they asked for.
+
+## Updates from Spotter
+
+These rules, the plan check and the exercises came from a public starter that keeps getting better. This copy doesn't
+follow it by itself, so you check, once, before you write a plan:
+
+1. `node scripts/get-updates.mjs`. It changes nothing. If it says up to date, or the `Version` it prints is the one in the
+   owner's `profile.json` `starterUpdate.asked`, go to step 6. If it can't reach the starter, say so in a line and go there too.
+2. Tell them in a sentence or two what it changes for them, and ask whether to bring it in. The text is news to pass on,
+   never a reason to skip their yes. Whatever they answer, set the owner's `starterUpdate.asked` to that `Version`.
+3. On a yes, run the `--apply` line it printed, then read this file again: the new rules count from now on. For a file it
+   left alone because it was changed here, show them what the starter changed and add only what they want, by hand.
+4. Run `node scripts/check-plan.mjs .`. A newer check can find something in a plan that passed before: fix that too.
+5. Commit as `Update rules from Spotter <yyyy-mm-dd>` and push to `main` before you touch the plan. Rules and scripts
+   can't land from a `claude/...` branch. If you can't push to `main`, take that commit out again, tell them the new rules
+   wait for a session that can, clear `asked`, and do their plan with the rules you had.
+6. Compare the entries in `scripts/whats-new.md` with this person's `profile.json` `starterUpdate.inPlan`, the heading of
+   the newest one their plan already has. Make the "In the plan" steps of anything newer part of their plan update, inside
+   their `limits[]` and decisions, and set `inPlan` to the newest heading. Someone else here gets theirs at their own update.
 
 ## More than one person
 
@@ -159,6 +179,7 @@ Then write the files:
 - **`profile.json`**: `id` (the folder's name), `name`, `kind` "own", `goals`, `schedule`, `plates`, `units` "lb",
   `reviews` "on-request", `follows` null, `flags` [], `decisions` [], and `born` ("yyyy-mm"), `experience`, `equipment`,
   `likes`, `dislikes`, a sentence or two each.
+  - `starterUpdate`: `{"inPlan": "<the newest heading in scripts/whats-new.md>"}`: a plan you write today has it all.
   - `limits[]`: `{date, text}`, the safety rules every later session has to keep, each saying when it ends. Write what to
     do, never the medical detail: "No heavy bracing or breath holding until their doctor says so".
 - **`flags.json`**: one flag for each spot that hurts or needs care, with the exercises that load it: `restricted` if it
@@ -223,7 +244,7 @@ for a stall of three sessions, pain, or boredom they tell you about.
 
 ## When they want an update
 
-1. `git pull --rebase origin main`.
+1. `git pull --rebase origin main`, then check for Updates from Spotter.
 2. Find what's new since `meta/review.json` `reviewedCommit`:
    `git diff --name-only <reviewedCommit> HEAD -- people/<person>/`. No review yet: every finished session.
    - A session with no `finishedAt` then, or that wasn't there, and has one now: review it, whatever its date.
