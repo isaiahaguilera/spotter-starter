@@ -32,9 +32,54 @@
     {
       "alts": [
         {
+          "exId": "horizontal-leg-press",
+          "load": "stack",
+          "needsWeight": true,
+          "weight": 0
+        },
+        {
+          "exId": "leg-press",
+          "load": "plates",
+          "needsWeight": true,
+          "weight": 0
+        },
+        {
+          "exId": "plate-seated-leg-press",
+          "load": "plates",
+          "needsWeight": true,
+          "weight": 0
+        },
+        {
+          "exId": "hack-squat",
+          "load": "plates",
+          "needsWeight": true,
+          "note": "The sled is heavy on its own, so start low.",
+          "weight": 0
+        },
+        {
+          "exId": "smith-squat",
+          "load": "plates",
+          "needsWeight": true,
+          "weight": 0
+        },
+        {
           "exId": "leg-extension",
           "load": "stack",
           "needsWeight": true,
+          "weight": 0
+        },
+        {
+          "exId": "split-squat",
+          "load": "bw",
+          "note": "Reps per leg. Hold something for balance.",
+          "perSide": true,
+          "weight": 0
+        },
+        {
+          "exId": "step-up",
+          "load": "bw",
+          "note": "Reps per leg. Low box.",
+          "perSide": true,
           "weight": 0
         }
       ],
@@ -61,9 +106,36 @@
           "weight": 0
         },
         {
+          "exId": "close-grip-pulldown",
+          "load": "stack",
+          "needsWeight": true,
+          "weight": 0
+        },
+        {
+          "exId": "underhand-pulldown",
+          "load": "stack",
+          "needsWeight": true,
+          "weight": 0
+        },
+        {
+          "exId": "plate-pulldown",
+          "load": "plates",
+          "needsWeight": true,
+          "weight": 0
+        },
+        {
           "exId": "assisted-pullup",
           "load": "stack",
           "needsWeight": true,
+          "note": "The weight is help, so more weight is easier.",
+          "weight": 0
+        },
+        {
+          "exId": "cable-pull-in",
+          "load": "stack",
+          "needsWeight": true,
+          "note": "Reps per arm.",
+          "perSide": true,
           "weight": 0
         }
       ],
@@ -88,6 +160,32 @@
           "load": "each",
           "needsWeight": true,
           "weight": 0
+        },
+        {
+          "exId": "smith-ohp",
+          "load": "plates",
+          "needsWeight": true,
+          "weight": 0
+        },
+        {
+          "exId": "landmine-press",
+          "load": "lb",
+          "needsWeight": true,
+          "note": "Reps per arm. Log only the plates you add; they all go on one end.",
+          "perSide": true,
+          "weight": 0
+        },
+        {
+          "exId": "lateral-raise",
+          "load": "each",
+          "needsWeight": true,
+          "weight": 0
+        },
+        {
+          "exId": "lateral-machine",
+          "load": "stack",
+          "needsWeight": true,
+          "weight": 0
         }
       ],
       "exId": "machine-ohp",
@@ -106,6 +204,36 @@
     },
     {
       "alts": [
+        {
+          "exId": "hip-thrust",
+          "load": "plates",
+          "needsWeight": true,
+          "weight": 0
+        },
+        {
+          "exId": "plate-hip-thrust",
+          "load": "plates",
+          "needsWeight": true,
+          "weight": 0
+        },
+        {
+          "exId": "smith-hip-thrust",
+          "load": "plates",
+          "needsWeight": true,
+          "weight": 0
+        },
+        {
+          "exId": "db-hip-thrust",
+          "load": "db",
+          "needsWeight": true,
+          "weight": 0
+        },
+        {
+          "exId": "cable-pull-through",
+          "load": "stack",
+          "needsWeight": true,
+          "weight": 0
+        },
         {
           "exId": "hip-abduction",
           "load": "stack",
@@ -130,8 +258,61 @@
     {
       "alts": [
         {
+          "exId": "forearm-plank",
+          "load": "bw",
+          "perSide": false,
+          "repHigh": 40,
+          "repLow": 20,
+          "unit": "sec",
+          "weight": 0
+        },
+        {
           "exId": "bird-dog",
           "load": "bw",
+          "perSide": true,
+          "repHigh": 10,
+          "repLow": 6,
+          "unit": "reps",
+          "weight": 0
+        },
+        {
+          "exId": "side-plank",
+          "load": "bw",
+          "perSide": true,
+          "repHigh": 30,
+          "repLow": 15,
+          "unit": "sec",
+          "weight": 0
+        },
+        {
+          "exId": "pallof",
+          "load": "stack",
+          "needsWeight": true,
+          "note": "Reps per side.",
+          "perSide": true,
+          "repHigh": 12,
+          "repLow": 8,
+          "unit": "reps",
+          "weight": 0
+        },
+        {
+          "exId": "ab-crunch-machine",
+          "load": "stack",
+          "needsWeight": true,
+          "perSide": false,
+          "repHigh": 15,
+          "repLow": 10,
+          "unit": "reps",
+          "weight": 0
+        },
+        {
+          "exId": "cable-crunch",
+          "load": "stack",
+          "needsWeight": true,
+          "perSide": false,
+          "repHigh": 15,
+          "repLow": 10,
+          "unit": "reps",
           "weight": 0
         }
       ],

@@ -138,9 +138,14 @@ step up at a time, and a set stops when form slips.
 Say it in plain words and agree on it.
 
 - **New to lifting, or back after months off:** 2 or 3 days, 5 or 6 exercises a day, 2 sets each, mostly machines and
-  simple dumbbell lifts, 10 to 15 reps, `rir` "3+". The same few exercises each week, so they get good at them. After 3
+  simple dumbbell lifts, 10 to 15 reps, `rir` "3+". The same few exercises each week, so they get good at them (no `rotate`). After 3
   or 4 weeks, once their form is steady and their guesses hold up, move `rir` to "1-2". The starter plan is this shape:
   adjusting it is often enough.
+- **Everyone gets a full Swap list, however new they are.** Each lift's `alts` holds every exercise at their gym that does
+  the same job, so a taken machine never leaves them stuck. Leave out only what goes against their `limits` or `dislikes`
+  and, in a first plan, what a restricted flag covers. An option already in the plan stays while a flag is restricted, as
+  `swapOnly: true` with its note. Give each its own `load`, a weight as careful as the main one's, `perSide` where it differs,
+  and a `note` when it needs one. Without `rotate` they only show on Swap, and the main exercise stays the same each week.
 - **Lifting now:** start from the sets and weights they do today, not from more.
 - **The week.** Start from the days they'll keep, then their goal and experience. Two days: full body both days. Three:
   full body, or legs, push and pull. Four: upper and lower body, twice each. Every muscle gets work each week, and the
