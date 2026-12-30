@@ -1,0 +1,18 @@
+{
+  "cues": [
+    "Sit tall, one arm at a time",
+    "Raise to shoulder height",
+    "Reps are per arm"
+  ],
+  "demo": "https://musclewiki.com/exercise/dumbbell-seated-single-arm-lateral-raise",
+  "equipment": "Dumbbell and bench",
+  "id": "seated-lateral",
+  "muscle": "Side shoulders",
+  "muscles": {
+    "primary": [
+      "side-delts"
+    ],
+    "secondary": []
+  },
+  "name": "Seated lateral raise (one arm)"
+}

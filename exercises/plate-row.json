@@ -1,0 +1,23 @@
+{
+  "cues": [
+    "Pull to your lower ribs",
+    "Squeeze your shoulder blades",
+    "Slow on the way back"
+  ],
+  "demo": "https://musclewiki.com/exercise/machine-plate-loaded-row",
+  "equipment": "Plate-loaded machine",
+  "id": "plate-row",
+  "muscle": "Mid back, lats",
+  "muscles": {
+    "primary": [
+      "upper-back",
+      "lats"
+    ],
+    "secondary": [
+      "biceps",
+      "rear-delts"
+    ]
+  },
+  "name": "Plate-loaded row (fixed seat)",
+  "setup": "Fixed seat: your body stays still and only your arms and back move. Chest on the pad if it has one."
+}

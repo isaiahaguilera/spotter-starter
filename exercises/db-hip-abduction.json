@@ -1,0 +1,20 @@
+{
+  "cues": [
+    "Hold a rack for balance",
+    "Lift the leg out to the side without leaning",
+    "Reps are per leg"
+  ],
+  "demo": "https://musclewiki.com/exercise/dumbbell-standing-hip-abduction",
+  "equipment": "Dumbbell",
+  "id": "db-hip-abduction",
+  "muscle": "Glute medius (hip stability)",
+  "muscles": {
+    "primary": [
+      "abductors"
+    ],
+    "secondary": [
+      "glutes"
+    ]
+  },
+  "name": "Standing hip abduction (dumbbell)"
+}

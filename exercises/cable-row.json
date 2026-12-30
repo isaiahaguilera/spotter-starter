@@ -1,0 +1,23 @@
+{
+  "cues": [
+    "Pull the handle to your belly button",
+    "Squeeze your shoulder blades together",
+    "Don't rock back to move the weight"
+  ],
+  "demo": "https://musclewiki.com/exercise/machine-seated-cable-row",
+  "equipment": "Cable",
+  "id": "cable-row",
+  "muscle": "Mid back, lats",
+  "muscles": {
+    "primary": [
+      "upper-back",
+      "lats"
+    ],
+    "secondary": [
+      "biceps",
+      "rear-delts"
+    ]
+  },
+  "name": "Seated cable row",
+  "setup": "Knees soft, chest tall."
+}

@@ -1,0 +1,20 @@
+{
+  "cues": [
+    "Sit tall, push the pads out",
+    "Pause at the widest point",
+    "Slow on the way back"
+  ],
+  "demo": "https://musclewiki.com/exercise/machine-hip-abduction",
+  "equipment": "Pin-stack machine",
+  "id": "hip-abduction",
+  "muscle": "Glute medius (hip stability)",
+  "muscles": {
+    "primary": [
+      "abductors"
+    ],
+    "secondary": [
+      "glutes"
+    ]
+  },
+  "name": "Hip abduction machine"
+}

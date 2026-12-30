@@ -1,0 +1,21 @@
+{
+  "cues": [
+    "Bar in front of the face",
+    "Ribs down, press up"
+  ],
+  "demo": "https://musclewiki.com/exercise/smith-machine-seated-overhead-press",
+  "equipment": "Smith machine",
+  "id": "smith-ohp",
+  "muscle": "Shoulders, triceps",
+  "muscles": {
+    "primary": [
+      "front-delts"
+    ],
+    "secondary": [
+      "triceps",
+      "side-delts"
+    ]
+  },
+  "name": "Smith machine seated shoulder press",
+  "setup": "Upright bench under the bar. Log only the plates you add."
+}

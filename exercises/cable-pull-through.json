@@ -1,0 +1,22 @@
+{
+  "cues": [
+    "Push your hips back, rope between your legs",
+    "Snap the hips forward and squeeze",
+    "Arms just hold the rope"
+  ],
+  "demo": "https://musclewiki.com/exercise/cable-pull-through",
+  "equipment": "Cable",
+  "id": "cable-pull-through",
+  "muscle": "Glutes, hamstrings",
+  "muscles": {
+    "primary": [
+      "glutes",
+      "hamstrings"
+    ],
+    "secondary": [
+      "lower-back"
+    ]
+  },
+  "name": "Cable pull-through",
+  "setup": "Rope on the low pulley. Face away and walk out two steps."
+}

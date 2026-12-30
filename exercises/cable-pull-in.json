@@ -1,0 +1,21 @@
+{
+  "cues": [
+    "Pull your elbow down to your ribs",
+    "Shoulder stays down, away from your ear",
+    "Reps are per arm"
+  ],
+  "demo": "https://musclewiki.com/exercise/cable-straight-arm-pull-in",
+  "equipment": "Cable with handle",
+  "id": "cable-pull-in",
+  "muscle": "Lats",
+  "muscles": {
+    "primary": [
+      "lats"
+    ],
+    "secondary": [
+      "upper-back"
+    ]
+  },
+  "name": "Single-arm cable pull-in",
+  "setup": "Handle on the high pulley. Kneel or sit facing it, one arm up."
+}

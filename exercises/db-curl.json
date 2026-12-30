@@ -1,0 +1,20 @@
+{
+  "cues": [
+    "Elbows by your sides",
+    "Curl up, squeeze, lower slowly",
+    "No swinging"
+  ],
+  "demo": "https://musclewiki.com/exercise/dumbbell-curl",
+  "equipment": "Dumbbells",
+  "id": "db-curl",
+  "muscle": "Biceps",
+  "muscles": {
+    "primary": [
+      "biceps"
+    ],
+    "secondary": [
+      "forearms"
+    ]
+  },
+  "name": "Dumbbell curl"
+}

@@ -1,0 +1,12 @@
+{
+  "activity": "walk",
+  "cardio": true,
+  "cues": [
+    "Quick steps, swing your arms",
+    "Hills make it count more"
+  ],
+  "equipment": "Cardio",
+  "id": "cardio-walk",
+  "muscle": "Heart and lungs",
+  "name": "Walk"
+}

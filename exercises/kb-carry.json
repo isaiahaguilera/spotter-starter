@@ -1,0 +1,21 @@
+{
+  "cues": [
+    "Tall posture",
+    "Short, steady steps"
+  ],
+  "demo": "https://musclewiki.com/exercise/kettlebell-farmers-carry",
+  "equipment": "Kettlebells",
+  "id": "kb-carry",
+  "muscle": "Grip, core, traps",
+  "muscles": {
+    "primary": [
+      "forearms",
+      "traps"
+    ],
+    "secondary": [
+      "abs",
+      "obliques"
+    ]
+  },
+  "name": "Kettlebell farmer carry"
+}

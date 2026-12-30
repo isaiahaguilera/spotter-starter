@@ -1,0 +1,23 @@
+{
+  "cues": [
+    "Pull to your lower chest",
+    "Squeeze your shoulder blades",
+    "Chest stays on the pad"
+  ],
+  "demo": "https://musclewiki.com/exercise/machine-plate-loaded-t-bar-row",
+  "equipment": "Plate-loaded machine",
+  "id": "tbar-row",
+  "muscle": "Mid back, lats",
+  "muscles": {
+    "primary": [
+      "upper-back",
+      "lats"
+    ],
+    "secondary": [
+      "biceps",
+      "rear-delts"
+    ]
+  },
+  "name": "Chest-supported T-bar row",
+  "setup": "Chest on the pad the whole set. Log only the plates you load."
+}

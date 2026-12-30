@@ -1,0 +1,20 @@
+{
+  "cues": [
+    "Press your hands straight out and hold 2 seconds",
+    "Don't let the cable twist you",
+    "Reps are per side"
+  ],
+  "demo": "https://musclewiki.com/exercise/cable-pallof-press",
+  "equipment": "Cable",
+  "id": "pallof",
+  "muscle": "Core (anti-rotation)",
+  "muscles": {
+    "primary": [
+      "obliques",
+      "abs"
+    ],
+    "secondary": []
+  },
+  "name": "Pallof press",
+  "setup": "Cable at chest height. Stand side-on to the machine, feet hip-width."
+}

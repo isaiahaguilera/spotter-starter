@@ -1,0 +1,11 @@
+{
+  "activity": "other",
+  "cardio": true,
+  "cues": [
+    "Anything that gets your heart rate up"
+  ],
+  "equipment": "Cardio",
+  "id": "cardio-other",
+  "muscle": "Heart and lungs",
+  "name": "Other cardio"
+}

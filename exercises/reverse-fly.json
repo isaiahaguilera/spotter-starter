@@ -1,0 +1,21 @@
+{
+  "cues": [
+    "Arms nearly straight",
+    "Sweep back and squeeze",
+    "Slow on the way in"
+  ],
+  "demo": "https://musclewiki.com/exercise/machine-reverse-fly",
+  "equipment": "Pec deck machine",
+  "id": "reverse-fly",
+  "muscle": "Rear shoulders",
+  "muscles": {
+    "primary": [
+      "rear-delts"
+    ],
+    "secondary": [
+      "upper-back"
+    ]
+  },
+  "name": "Reverse fly machine",
+  "setup": "Face the pad. Handles at shoulder height."
+}

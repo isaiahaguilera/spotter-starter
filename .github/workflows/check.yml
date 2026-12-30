@@ -1,0 +1,39 @@
+# Checks the coach's files on every push that changes them. A failure emails the repo's owner (GitHub notifies the repo owner).
+# The phone's uploads (workouts, checks, notes) don't touch these paths, so they don't run it. Files the coach's
+# commits changed must be coach files (--changed); the phone's commits ("log: ...") and by-hand record fixes
+# ("Fix ...") are left out of that list.
+name: Check the plan
+on:
+  push:
+    branches: [main]
+    paths:
+      - "people/*/plan/**"
+      - "people/*/profile.json"
+      - "people/*/rules.json"
+      - "people/*/flags.json"
+      - "people/*/meta/state.json"
+      - "people/*/meta/review.json"
+      - "people/*/changes/**"
+      - "exercises/**"
+      - "scripts/**"
+      - "AGENTS.md"
+      - ".github/workflows/*.yml"
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - name: Check the plan
+        env:
+          BEFORE: ${{ github.event.before }}
+        run: |
+          args=()
+          if git cat-file -e "$BEFORE^{commit}" 2>/dev/null; then
+            while IFS=$'\t' read -r sha subject; do
+              case "$subject" in "log:"*|"Fix "*) continue ;; esac
+              while IFS= read -r f; do [ -n "$f" ] && args+=(--changed "$f"); done < <(git diff-tree --no-commit-id --name-only -r "$sha")
+            done < <(git log --no-merges --format=$'%H\t%s' "$BEFORE..$GITHUB_SHA")
+          fi
+          node scripts/check-plan.mjs . "${args[@]}"

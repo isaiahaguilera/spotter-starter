@@ -1,0 +1,21 @@
+{
+  "cues": [
+    "Lower to mid-chest, elbows about 45° from your body",
+    "Press up and slightly in"
+  ],
+  "demo": "https://musclewiki.com/exercise/dumbbell-bench-press",
+  "equipment": "Dumbbells and flat bench",
+  "id": "db-bench",
+  "muscle": "Chest, triceps",
+  "muscles": {
+    "primary": [
+      "chest"
+    ],
+    "secondary": [
+      "triceps",
+      "front-delts"
+    ]
+  },
+  "name": "Dumbbell bench press",
+  "setup": "Feet flat, shoulder blades pinched and down."
+}

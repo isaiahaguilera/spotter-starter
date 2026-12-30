@@ -1,0 +1,21 @@
+{
+  "cues": [
+    "Hands just outside your thighs",
+    "Shrug straight up; no rolling",
+    "Rack it standing tall"
+  ],
+  "demo": "https://musclewiki.com/exercise/barbell-shrug",
+  "equipment": "Barbell and rack",
+  "id": "barbell-shrug",
+  "muscle": "Traps",
+  "muscles": {
+    "primary": [
+      "traps"
+    ],
+    "secondary": [
+      "forearms"
+    ]
+  },
+  "name": "Barbell shrug",
+  "setup": "Set the rack's hooks or safety bars at mid-thigh and lift the bar out from there, never off the floor."
+}

@@ -1,0 +1,19 @@
+{
+  "cues": [
+    "Brace your core first",
+    "Raise to shoulder height, leading with the elbows",
+    "No swinging; if you need momentum, go lighter"
+  ],
+  "demo": "https://musclewiki.com/exercise/dumbbell-lateral-raise",
+  "equipment": "Dumbbells",
+  "id": "lateral-raise",
+  "muscle": "Side shoulders",
+  "muscles": {
+    "primary": [
+      "side-delts"
+    ],
+    "secondary": []
+  },
+  "name": "Standing lateral raise",
+  "setup": "Stand tall, knees soft."
+}

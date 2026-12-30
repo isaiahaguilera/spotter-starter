@@ -1,0 +1,12 @@
+{
+  "activity": "elliptical",
+  "cardio": true,
+  "cues": [
+    "Low resistance, fast pace",
+    "Push and pull the handles"
+  ],
+  "equipment": "Cardio",
+  "id": "cardio-elliptical",
+  "muscle": "Heart and lungs",
+  "name": "Elliptical"
+}

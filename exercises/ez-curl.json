@@ -1,0 +1,21 @@
+{
+  "cues": [
+    "Elbows by your sides",
+    "Curl up, squeeze, lower slowly",
+    "No swinging"
+  ],
+  "demo": "https://musclewiki.com/exercise/ez-bar-curl",
+  "equipment": "EZ bar",
+  "id": "ez-curl",
+  "muscle": "Biceps",
+  "muscles": {
+    "primary": [
+      "biceps"
+    ],
+    "secondary": [
+      "forearms"
+    ]
+  },
+  "name": "EZ-bar curl",
+  "setup": "Use a fixed EZ bar or an empty one. Log the total weight."
+}

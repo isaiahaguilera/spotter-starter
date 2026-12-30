@@ -1,0 +1,154 @@
+{
+  "focus": "Full body",
+  "format": 1,
+  "items": [
+    {
+      "alts": [
+        {
+          "exId": "cardio-elliptical",
+          "load": "cardio"
+        },
+        {
+          "exId": "cardio-treadmill",
+          "load": "cardio"
+        }
+      ],
+      "exId": "cardio-bike",
+      "load": "cardio",
+      "rest": 0,
+      "rir": "",
+      "role": "cardio",
+      "setPlan": [
+        {
+          "effort": "chat",
+          "min": 5,
+          "note": "Easy, just get warm"
+        }
+      ],
+      "sets": 1,
+      "slot": "Warm-up",
+      "unit": "min"
+    },
+    {
+      "alts": [
+        {
+          "exId": "leg-extension",
+          "load": "stack",
+          "needsWeight": true,
+          "weight": 0
+        }
+      ],
+      "exId": "goblet-squat",
+      "load": "db",
+      "needsWeight": true,
+      "note": "Start light. Add weight until the last reps feel like you could do about 3 more.",
+      "repHigh": 15,
+      "repLow": 10,
+      "rest": 90,
+      "rir": "3+",
+      "role": "anchor",
+      "sets": 2,
+      "slot": "Legs",
+      "unit": "reps",
+      "weight": 0
+    },
+    {
+      "alts": [
+        {
+          "exId": "neutral-pulldown",
+          "load": "stack",
+          "needsWeight": true,
+          "weight": 0
+        },
+        {
+          "exId": "assisted-pullup",
+          "load": "stack",
+          "needsWeight": true,
+          "weight": 0
+        }
+      ],
+      "exId": "lat-pulldown",
+      "load": "stack",
+      "needsWeight": true,
+      "note": "",
+      "repHigh": 15,
+      "repLow": 10,
+      "rest": 90,
+      "rir": "3+",
+      "role": "anchor",
+      "sets": 2,
+      "slot": "Back",
+      "unit": "reps",
+      "weight": 0
+    },
+    {
+      "alts": [
+        {
+          "exId": "db-ohp",
+          "load": "each",
+          "needsWeight": true,
+          "weight": 0
+        }
+      ],
+      "exId": "machine-ohp",
+      "load": "stack",
+      "needsWeight": true,
+      "note": "",
+      "repHigh": 15,
+      "repLow": 10,
+      "rest": 90,
+      "rir": "3+",
+      "role": "anchor",
+      "sets": 2,
+      "slot": "Shoulders",
+      "unit": "reps",
+      "weight": 0
+    },
+    {
+      "alts": [
+        {
+          "exId": "hip-abduction",
+          "load": "stack",
+          "needsWeight": true,
+          "weight": 0
+        }
+      ],
+      "exId": "db-glute-bridge",
+      "load": "db",
+      "needsWeight": true,
+      "note": "",
+      "repHigh": 15,
+      "repLow": 10,
+      "rest": 75,
+      "rir": "3+",
+      "role": "accessory",
+      "sets": 2,
+      "slot": "Glutes",
+      "unit": "reps",
+      "weight": 0
+    },
+    {
+      "alts": [
+        {
+          "exId": "bird-dog",
+          "load": "bw",
+          "weight": 0
+        }
+      ],
+      "exId": "dead-bug",
+      "load": "bw",
+      "note": "",
+      "perSide": true,
+      "repHigh": 10,
+      "repLow": 6,
+      "rest": 60,
+      "rir": "3+",
+      "role": "core",
+      "sets": 2,
+      "slot": "Core",
+      "unit": "reps",
+      "weight": 0
+    }
+  ],
+  "title": "Day B"
+}

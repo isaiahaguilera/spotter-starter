@@ -1,0 +1,21 @@
+{
+  "decisions": [],
+  "flags": [],
+  "follows": null,
+  "goals": "",
+  "id": "me",
+  "kind": "own",
+  "limits": [],
+  "name": "",
+  "plates": [
+    45,
+    35,
+    25,
+    10,
+    5,
+    2.5
+  ],
+  "reviews": "on-request",
+  "schedule": "3 days a week.",
+  "units": "lb"
+}

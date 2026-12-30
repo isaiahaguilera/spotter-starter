@@ -1,0 +1,21 @@
+{
+  "cues": [
+    "Shoulder blades pinched",
+    "Touch mid-chest, press up"
+  ],
+  "demo": "https://musclewiki.com/exercise/smith-machine-bench-press",
+  "equipment": "Smith machine",
+  "id": "smith-bench",
+  "muscle": "Chest, triceps",
+  "muscles": {
+    "primary": [
+      "chest"
+    ],
+    "secondary": [
+      "triceps",
+      "front-delts"
+    ]
+  },
+  "name": "Smith machine bench press",
+  "setup": "Bench under the bar so it touches mid-chest. Log only the plates you add."
+}

@@ -1,0 +1,19 @@
+{
+  "cues": [
+    "Let your wrists drop all the way",
+    "Lift the back of your hand up as high as you can",
+    "Go light"
+  ],
+  "demo": "https://musclewiki.com/exercise/dumbbell-wrist-extension",
+  "equipment": "Dumbbells and bench",
+  "id": "reverse-wrist-curl",
+  "muscle": "Forearms",
+  "muscles": {
+    "primary": [
+      "forearms"
+    ],
+    "secondary": []
+  },
+  "name": "Reverse wrist curl",
+  "setup": "Sit with your forearms on your thighs or a bench, palms down, wrists just past the edge."
+}

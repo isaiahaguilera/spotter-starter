@@ -1,0 +1,44 @@
+# Lands a coach update when a cloud session couldn't push to main and pushed its own claude/... branch instead
+# (the backup route; AGENTS.md step 7). It uses main's checker, never the branch's; refuses a branch that changes
+# anything but coach records (scripts and workflows land only by a direct push to main); checks the merged result
+# before pushing it; then deletes the branch. A failure leaves the branch for a look and emails the repo's owner.
+name: Land the coach's update
+on:
+  push:
+    branches: ["claude/**"]
+permissions:
+  contents: write
+concurrency:
+  group: land-${{ github.ref }}
+  cancel-in-progress: false
+jobs:
+  land:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - name: Land it
+        run: |
+          git config user.name "Coach update"
+          git config user.email "coach-update@users.noreply.github.com"
+          branch="${GITHUB_REF_NAME}"
+          for i in 1 2 3 4 5; do
+            git fetch origin main
+            git show origin/main:scripts/check-plan.mjs > "$RUNNER_TEMP/check-plan.mjs"
+            base=$(git merge-base origin/main "$GITHUB_SHA")
+            args=()
+            while IFS= read -r f; do
+              [ -z "$f" ] && continue
+              case "$f" in scripts/*|.github/*|AGENTS.md) echo "$f: lands only by a push to main" >&2; exit 1 ;; esac
+              args+=(--changed "$f")
+            done < <(git diff --name-only "$base" "$GITHUB_SHA")
+            git checkout -q -B main origin/main
+            git merge --no-edit -m "Land $branch" "$GITHUB_SHA"
+            # The merged result, with main's checker.
+            node "$RUNNER_TEMP/check-plan.mjs" . "${args[@]}"
+            if git push origin main; then git push origin --delete "$branch" || true; exit 0; fi
+            sleep 5
+          done
+          echo "main kept moving; push the branch again to retry" >&2
+          exit 1

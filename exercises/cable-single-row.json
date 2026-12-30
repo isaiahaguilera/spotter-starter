@@ -1,0 +1,23 @@
+{
+  "cues": [
+    "Pull your elbow back past your ribs",
+    "No twisting",
+    "Reps are per arm"
+  ],
+  "demo": "https://musclewiki.com/exercise/cable-single-arm-neutral-grip-row",
+  "equipment": "Cable with handle",
+  "id": "cable-single-row",
+  "muscle": "Lats, mid back",
+  "muscles": {
+    "primary": [
+      "lats",
+      "upper-back"
+    ],
+    "secondary": [
+      "biceps",
+      "rear-delts"
+    ]
+  },
+  "name": "Single-arm cable row",
+  "setup": "Handle on a low or mid pulley, sit or stand tall."
+}

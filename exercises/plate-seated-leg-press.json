@@ -1,0 +1,22 @@
+{
+  "cues": [
+    "Back and hips stay on the pad",
+    "Push through your whole foot",
+    "Stop just short of locking your knees"
+  ],
+  "demo": "https://musclewiki.com/exercise/machine-horizontal-leg-press",
+  "equipment": "Plate-loaded machine",
+  "id": "plate-seated-leg-press",
+  "muscle": "Quads, glutes",
+  "muscles": {
+    "primary": [
+      "quads",
+      "glutes"
+    ],
+    "secondary": [
+      "adductors"
+    ]
+  },
+  "name": "Seated leg press (plate-loaded)",
+  "setup": "Set the seat so your knees start at about 90°, back flat on the pad. Log only the plates you load."
+}

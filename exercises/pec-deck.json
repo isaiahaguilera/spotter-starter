@@ -1,0 +1,21 @@
+{
+  "cues": [
+    "Keep a slight bend in your elbows the whole time",
+    "Bring the handles together and squeeze",
+    "Open slowly until you feel a stretch, not past it"
+  ],
+  "demo": "https://musclewiki.com/exercise/machine-pec-fly",
+  "equipment": "Pin-stack machine",
+  "id": "pec-deck",
+  "muscle": "Chest",
+  "muscles": {
+    "primary": [
+      "chest"
+    ],
+    "secondary": [
+      "front-delts"
+    ]
+  },
+  "name": "Pec deck (chest fly machine)",
+  "setup": "Seat so the handles are at chest height. Back flat against the pad."
+}

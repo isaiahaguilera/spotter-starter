@@ -1,0 +1,12 @@
+{
+  "activity": "swim",
+  "cardio": true,
+  "cues": [
+    "Any stroke",
+    "Easy push-offs from the wall"
+  ],
+  "equipment": "Cardio",
+  "id": "cardio-swim",
+  "muscle": "Heart and lungs",
+  "name": "Swim"
+}

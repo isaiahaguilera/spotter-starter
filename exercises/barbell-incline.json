@@ -1,0 +1,22 @@
+{
+  "cues": [
+    "Shoulder blades pinched and down",
+    "Lower to the upper chest, elbows tucked",
+    "Stop at any shoulder pinch"
+  ],
+  "demo": "https://musclewiki.com/exercise/barbell-incline-bench-press",
+  "equipment": "Barbell and incline bench with safeties",
+  "id": "barbell-incline",
+  "muscle": "Upper chest, shoulders",
+  "muscles": {
+    "primary": [
+      "chest"
+    ],
+    "secondary": [
+      "front-delts",
+      "triceps"
+    ]
+  },
+  "name": "Barbell incline bench press",
+  "setup": "Use the rack's safeties."
+}

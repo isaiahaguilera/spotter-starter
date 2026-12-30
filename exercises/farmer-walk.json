@@ -1,0 +1,23 @@
+{
+  "cues": [
+    "Shoulders down, chest up",
+    "Short, steady steps",
+    "Time is per round"
+  ],
+  "demo": "https://musclewiki.com/exercise/dumbbell-farmer-walk",
+  "equipment": "Dumbbells",
+  "id": "farmer-walk",
+  "muscle": "Grip, core, traps",
+  "muscles": {
+    "primary": [
+      "forearms",
+      "traps"
+    ],
+    "secondary": [
+      "abs",
+      "obliques"
+    ]
+  },
+  "name": "Farmer walk",
+  "setup": "Heavy dumbbell in each hand, standing tall."
+}

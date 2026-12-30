@@ -1,0 +1,21 @@
+{
+  "cues": [
+    "Keep a slight bend in your elbows the whole time",
+    "Open wide until you feel a stretch across your chest, no lower",
+    "Squeeze your chest to bring them back together"
+  ],
+  "demo": "https://musclewiki.com/exercise/dumbbell-chest-fly",
+  "equipment": "Dumbbells",
+  "id": "db-fly",
+  "muscle": "Chest",
+  "muscles": {
+    "primary": [
+      "chest"
+    ],
+    "secondary": [
+      "front-delts"
+    ]
+  },
+  "name": "Dumbbell chest fly",
+  "setup": "Lie flat on a bench, feet planted, dumbbells over your chest with palms facing each other."
+}

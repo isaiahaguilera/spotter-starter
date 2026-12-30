@@ -1,0 +1,22 @@
+{
+  "cues": [
+    "Lower until your knees reach about 90°, hips stay on the pad",
+    "Push through your whole foot",
+    "Stop just short of locking your knees"
+  ],
+  "demo": "https://musclewiki.com/exercise/machine-leg-press",
+  "equipment": "Plate-loaded machine",
+  "id": "leg-press",
+  "muscle": "Quads, glutes",
+  "muscles": {
+    "primary": [
+      "quads",
+      "glutes"
+    ],
+    "secondary": [
+      "adductors"
+    ]
+  },
+  "name": "Leg press",
+  "setup": "Back and hips flat against the pad. Feet shoulder-width in the middle of the platform."
+}

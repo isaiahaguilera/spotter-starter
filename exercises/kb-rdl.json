@@ -1,0 +1,23 @@
+{
+  "cues": [
+    "Brace before every rep",
+    "Soft knees, push your hips back",
+    "Flat back the whole time; stop the set if your low back takes over"
+  ],
+  "demo": "https://musclewiki.com/exercise/kettlebell-romanian-deadlift",
+  "equipment": "Kettlebells",
+  "id": "kb-rdl",
+  "muscle": "Hamstrings, glutes, low back",
+  "muscles": {
+    "primary": [
+      "hamstrings",
+      "glutes",
+      "lower-back"
+    ],
+    "secondary": [
+      "forearms"
+    ]
+  },
+  "name": "Kettlebell Romanian deadlift",
+  "setup": "Stand tall with a kettlebell in each hand in front of your thighs."
+}

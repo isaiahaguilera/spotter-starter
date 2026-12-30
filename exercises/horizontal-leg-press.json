@@ -1,0 +1,22 @@
+{
+  "cues": [
+    "Back flat on the pad",
+    "Push through your whole foot",
+    "Control the return"
+  ],
+  "demo": "https://musclewiki.com/exercise/machine-horizontal-leg-press",
+  "equipment": "Pin-stack machine",
+  "id": "horizontal-leg-press",
+  "muscle": "Quads, glutes",
+  "muscles": {
+    "primary": [
+      "quads",
+      "glutes"
+    ],
+    "secondary": [
+      "adductors"
+    ]
+  },
+  "name": "Seated leg press (pin stack)",
+  "setup": "Adjust the seat so your knees start at about 90°."
+}

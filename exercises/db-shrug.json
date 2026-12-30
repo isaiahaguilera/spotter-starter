@@ -1,0 +1,21 @@
+{
+  "cues": [
+    "Shrug straight up toward your ears; no rolling",
+    "Squeeze for a second at the top",
+    "Chin tucked; don't push your head forward"
+  ],
+  "demo": "https://musclewiki.com/exercise/dumbbell-shrug",
+  "equipment": "Dumbbells",
+  "id": "db-shrug",
+  "muscle": "Traps",
+  "muscles": {
+    "primary": [
+      "traps"
+    ],
+    "secondary": [
+      "forearms"
+    ]
+  },
+  "name": "Dumbbell shrug",
+  "setup": "Stand tall, dumbbells at your sides, palms facing in."
+}

@@ -1,0 +1,18 @@
+{
+  "cues": [
+    "Low pulley, cable across the front of the body",
+    "Raise to shoulder height",
+    "Reps are per arm"
+  ],
+  "demo": "https://musclewiki.com/exercise/cable-low-single-arm-lateral-raise",
+  "equipment": "Cable",
+  "id": "cable-lateral",
+  "muscle": "Side shoulders",
+  "muscles": {
+    "primary": [
+      "side-delts"
+    ],
+    "secondary": []
+  },
+  "name": "Cable lateral raise (one arm)"
+}

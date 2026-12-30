@@ -1,0 +1,19 @@
+{
+  "cues": [
+    "Elbows stay pointed up",
+    "Bend only at the elbows, lower beside your head",
+    "Straighten fully, lower slowly"
+  ],
+  "demo": "https://musclewiki.com/exercise/dumbbell-skullcrusher",
+  "equipment": "Dumbbells and flat bench",
+  "id": "db-skullcrusher",
+  "muscle": "Triceps",
+  "muscles": {
+    "primary": [
+      "triceps"
+    ],
+    "secondary": []
+  },
+  "name": "Dumbbell skull crusher",
+  "setup": "Lie on a flat bench, dumbbells straight up over your shoulders, palms facing each other."
+}

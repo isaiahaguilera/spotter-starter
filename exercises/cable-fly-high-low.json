@@ -1,0 +1,22 @@
+{
+  "cues": [
+    "Soft bend in your elbows the whole time",
+    "Pull down and across until your hands meet near your belt",
+    "Squeeze your chest, then let your arms rise slowly",
+    "Stop the stretch before your shoulders feel pulled"
+  ],
+  "demo": "https://musclewiki.com/exercise/cable-high-to-low-fly",
+  "equipment": "Cable",
+  "id": "cable-fly-high-low",
+  "muscle": "Lower chest",
+  "muscles": {
+    "primary": [
+      "chest"
+    ],
+    "secondary": [
+      "front-delts"
+    ]
+  },
+  "name": "High-to-low cable fly",
+  "setup": "Both pulleys set high, one handle in each hand, one foot forward. Weight is per handle."
+}

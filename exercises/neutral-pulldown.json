@@ -1,0 +1,21 @@
+{
+  "cues": [
+    "Palms facing each other",
+    "Pull to the upper chest",
+    "Slow on the way up"
+  ],
+  "demo": "https://musclewiki.com/exercise/neutral-pulldown",
+  "equipment": "Cable",
+  "id": "neutral-pulldown",
+  "muscle": "Lats, upper back",
+  "muscles": {
+    "primary": [
+      "lats"
+    ],
+    "secondary": [
+      "biceps",
+      "upper-back"
+    ]
+  },
+  "name": "Neutral-grip pulldown"
+}

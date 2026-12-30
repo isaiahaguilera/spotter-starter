@@ -1,0 +1,20 @@
+{
+  "cues": [
+    "Elbows pinned at your sides",
+    "Curl up without letting your wrists bend back",
+    "Lower slowly"
+  ],
+  "demo": "https://musclewiki.com/exercise/barbell-reverse-curl",
+  "equipment": "Dumbbells or EZ bar",
+  "id": "reverse-curl",
+  "muscle": "Forearms, biceps",
+  "muscles": {
+    "primary": [
+      "forearms",
+      "biceps"
+    ],
+    "secondary": []
+  },
+  "name": "Reverse curl",
+  "setup": "Palms down. Dumbbells (weight is per dumbbell) or an EZ bar (log the total weight)."
+}

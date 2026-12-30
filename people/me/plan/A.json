@@ -1,0 +1,164 @@
+{
+  "focus": "Full body",
+  "format": 1,
+  "items": [
+    {
+      "alts": [
+        {
+          "exId": "cardio-elliptical",
+          "load": "cardio"
+        },
+        {
+          "exId": "cardio-treadmill",
+          "load": "cardio"
+        }
+      ],
+      "exId": "cardio-bike",
+      "load": "cardio",
+      "rest": 0,
+      "rir": "",
+      "role": "cardio",
+      "setPlan": [
+        {
+          "effort": "chat",
+          "min": 5,
+          "note": "Easy, just get warm"
+        }
+      ],
+      "sets": 1,
+      "slot": "Warm-up",
+      "unit": "min"
+    },
+    {
+      "alts": [
+        {
+          "exId": "leg-press",
+          "load": "plates",
+          "needsWeight": true,
+          "weight": 0
+        },
+        {
+          "exId": "goblet-squat",
+          "load": "db",
+          "needsWeight": true,
+          "weight": 0
+        }
+      ],
+      "exId": "horizontal-leg-press",
+      "load": "stack",
+      "needsWeight": true,
+      "note": "Start light. Add weight until the last reps feel like you could do about 3 more.",
+      "repHigh": 15,
+      "repLow": 10,
+      "rest": 90,
+      "rir": "3+",
+      "role": "anchor",
+      "sets": 2,
+      "slot": "Legs",
+      "unit": "reps",
+      "weight": 0
+    },
+    {
+      "alts": [
+        {
+          "exId": "db-bench",
+          "load": "each",
+          "needsWeight": true,
+          "weight": 0
+        }
+      ],
+      "exId": "chest-press",
+      "load": "stack",
+      "needsWeight": true,
+      "note": "",
+      "repHigh": 15,
+      "repLow": 10,
+      "rest": 90,
+      "rir": "3+",
+      "role": "anchor",
+      "sets": 2,
+      "slot": "Chest",
+      "unit": "reps",
+      "weight": 0
+    },
+    {
+      "alts": [
+        {
+          "exId": "cable-row",
+          "load": "stack",
+          "needsWeight": true,
+          "weight": 0
+        },
+        {
+          "exId": "db-row",
+          "load": "db",
+          "needsWeight": true,
+          "perSide": true,
+          "weight": 0
+        }
+      ],
+      "exId": "machine-row",
+      "load": "stack",
+      "needsWeight": true,
+      "note": "",
+      "repHigh": 15,
+      "repLow": 10,
+      "rest": 90,
+      "rir": "3+",
+      "role": "anchor",
+      "sets": 2,
+      "slot": "Back",
+      "unit": "reps",
+      "weight": 0
+    },
+    {
+      "alts": [
+        {
+          "exId": "lying-leg-curl",
+          "load": "stack",
+          "needsWeight": true,
+          "weight": 0
+        }
+      ],
+      "exId": "seated-leg-curl",
+      "load": "stack",
+      "needsWeight": true,
+      "note": "",
+      "repHigh": 15,
+      "repLow": 10,
+      "rest": 75,
+      "rir": "3+",
+      "role": "accessory",
+      "sets": 2,
+      "slot": "Hamstrings",
+      "unit": "reps",
+      "weight": 0
+    },
+    {
+      "alts": [
+        {
+          "exId": "dead-bug",
+          "load": "bw",
+          "perSide": true,
+          "repHigh": 10,
+          "repLow": 6,
+          "unit": "reps",
+          "weight": 0
+        }
+      ],
+      "exId": "forearm-plank",
+      "load": "bw",
+      "note": "",
+      "repHigh": 40,
+      "repLow": 20,
+      "rest": 60,
+      "rir": "3+",
+      "role": "core",
+      "sets": 2,
+      "slot": "Core",
+      "unit": "sec",
+      "weight": 0
+    }
+  ],
+  "title": "Day A"
+}

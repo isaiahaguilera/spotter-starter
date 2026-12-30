@@ -1,0 +1,22 @@
+{
+  "cues": [
+    "Press out without shrugging",
+    "Control the return; stop before the weight touches down",
+    "Keep your back on the pad"
+  ],
+  "demo": "https://musclewiki.com/exercise/machine-chest-press",
+  "equipment": "Pin-stack machine",
+  "id": "chest-press",
+  "muscle": "Chest, triceps",
+  "muscles": {
+    "primary": [
+      "chest"
+    ],
+    "secondary": [
+      "triceps",
+      "front-delts"
+    ]
+  },
+  "name": "Chest press machine",
+  "setup": "Back flat against the pad the whole set. Seat height so the handles line up with mid-chest."
+}

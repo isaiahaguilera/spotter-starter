@@ -1,0 +1,17 @@
+{
+  "cues": [
+    "Slow stretch at the bottom",
+    "Pause at the top"
+  ],
+  "demo": "https://musclewiki.com/exercise/machine-plate-loaded-calf-raise",
+  "equipment": "Plate-loaded machine",
+  "id": "plate-calf",
+  "muscle": "Calves",
+  "muscles": {
+    "primary": [
+      "calves"
+    ],
+    "secondary": []
+  },
+  "name": "Plate-loaded calf raise"
+}

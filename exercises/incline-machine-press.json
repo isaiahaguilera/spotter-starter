@@ -1,0 +1,21 @@
+{
+  "cues": [
+    "Press up without shrugging",
+    "Slow on the way back"
+  ],
+  "demo": "https://musclewiki.com/exercise/machine-plate-loaded-incline-chest-press",
+  "equipment": "Plate-loaded machine",
+  "id": "incline-machine-press",
+  "muscle": "Upper chest, shoulders",
+  "muscles": {
+    "primary": [
+      "chest"
+    ],
+    "secondary": [
+      "front-delts",
+      "triceps"
+    ]
+  },
+  "name": "Incline chest press (plate-loaded)",
+  "setup": "Back flat on the pad, handles at upper-chest height."
+}

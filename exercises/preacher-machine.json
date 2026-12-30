@@ -1,0 +1,21 @@
+{
+  "cues": [
+    "Curl up and squeeze",
+    "Lower all the way, slowly",
+    "Don't lift your elbows off the pad"
+  ],
+  "demo": "https://musclewiki.com/exercise/machine-seated-plate-loaded-preacher-curl",
+  "equipment": "Plate-loaded machine",
+  "id": "preacher-machine",
+  "muscle": "Biceps",
+  "muscles": {
+    "primary": [
+      "biceps"
+    ],
+    "secondary": [
+      "forearms"
+    ]
+  },
+  "name": "Preacher curl machine",
+  "setup": "Armpits snug against the top of the pad."
+}

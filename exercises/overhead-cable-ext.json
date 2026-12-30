@@ -1,0 +1,18 @@
+{
+  "cues": [
+    "Face away from the pulley, rope behind your head",
+    "Elbows point forward and stay still",
+    "Extend fully, return slowly"
+  ],
+  "demo": "https://musclewiki.com/exercise/cable-rope-overhead-tricep-extension",
+  "equipment": "Cable",
+  "id": "overhead-cable-ext",
+  "muscle": "Triceps",
+  "muscles": {
+    "primary": [
+      "triceps"
+    ],
+    "secondary": []
+  },
+  "name": "Overhead cable triceps extension"
+}

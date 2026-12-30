@@ -1,0 +1,13 @@
+{
+  "activity": "bike",
+  "cardio": true,
+  "cues": [
+    "Low resistance, quick pedaling",
+    "Go fast, not heavy"
+  ],
+  "equipment": "Cardio",
+  "id": "cardio-bike",
+  "muscle": "Heart and lungs",
+  "name": "Bike",
+  "setup": "Seat at hip height, with a slight bend in your knee at the bottom."
+}

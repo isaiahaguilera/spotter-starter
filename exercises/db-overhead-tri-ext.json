@@ -1,0 +1,19 @@
+{
+  "cues": [
+    "Elbows point forward, close to your head",
+    "Lower behind your head until you feel a stretch",
+    "Ribs down, back against the pad"
+  ],
+  "demo": "https://musclewiki.com/exercise/dumbbell-seated-overhead-tricep-extension",
+  "equipment": "Dumbbell",
+  "id": "db-overhead-tri-ext",
+  "muscle": "Triceps",
+  "muscles": {
+    "primary": [
+      "triceps"
+    ],
+    "secondary": []
+  },
+  "name": "Seated overhead triceps extension",
+  "setup": "Sit on a bench with back support. Hold one dumbbell overhead with both hands under the top end."
+}

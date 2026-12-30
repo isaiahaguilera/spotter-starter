@@ -1,0 +1,22 @@
+{
+  "cues": [
+    "Shoulder blades pinched and down",
+    "Elbows about 45° from your body, touch mid-chest",
+    "Stop at any shoulder pinch"
+  ],
+  "demo": "https://musclewiki.com/exercise/barbell-bench-press",
+  "equipment": "Barbell and bench with safeties",
+  "id": "barbell-bench",
+  "muscle": "Chest, triceps",
+  "muscles": {
+    "primary": [
+      "chest"
+    ],
+    "secondary": [
+      "triceps",
+      "front-delts"
+    ]
+  },
+  "name": "Barbell bench press",
+  "setup": "Set the rack's safety bars just below chest height. Eyes under the bar, feet flat."
+}

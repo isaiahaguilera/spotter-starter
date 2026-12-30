@@ -1,0 +1,20 @@
+{
+  "cues": [
+    "Ankle strap on, sit facing the pulley",
+    "Curl the heel under the seat",
+    "Reps are per leg"
+  ],
+  "demo": "https://musclewiki.com/exercise/cable-seated-leg-curl",
+  "equipment": "Cable",
+  "id": "cable-leg-curl",
+  "muscle": "Hamstrings",
+  "muscles": {
+    "primary": [
+      "hamstrings"
+    ],
+    "secondary": [
+      "calves"
+    ]
+  },
+  "name": "Cable seated leg curl"
+}

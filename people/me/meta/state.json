@@ -1,0 +1,14 @@
+{
+  "backCheck": false,
+  "block": 1,
+  "blockWeeks": 8,
+  "cardioTarget": 0,
+  "checkLabel": "",
+  "phase": "Learning the lifts",
+  "queue": [
+    "A",
+    "B",
+    "C"
+  ],
+  "repRule": "Stop each set with about 3 reps left. When every set reaches the top of the range, the weight goes up next time."
+}

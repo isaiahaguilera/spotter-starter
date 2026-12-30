@@ -1,0 +1,21 @@
+{
+  "cues": [
+    "Release the safety handles before your first rep",
+    "Sit down until your thighs are about parallel",
+    "Push through your whole foot; heels stay down"
+  ],
+  "demo": "https://musclewiki.com/exercise/machine-hack-squat",
+  "equipment": "Plate-loaded machine",
+  "id": "hack-squat",
+  "muscle": "Quads, glutes",
+  "muscles": {
+    "primary": [
+      "quads"
+    ],
+    "secondary": [
+      "glutes"
+    ]
+  },
+  "name": "Hack squat",
+  "setup": "Shoulders under the pads, back flat, feet shoulder-width in the middle of the platform. Log only the plates you load."
+}

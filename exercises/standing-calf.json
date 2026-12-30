@@ -1,0 +1,17 @@
+{
+  "cues": [
+    "Slow stretch at the bottom",
+    "Pause at the top"
+  ],
+  "demo": "https://musclewiki.com/exercise/machine-standing-calf-raises",
+  "equipment": "Pin-stack machine",
+  "id": "standing-calf",
+  "muscle": "Calves",
+  "muscles": {
+    "primary": [
+      "calves"
+    ],
+    "secondary": []
+  },
+  "name": "Standing calf raise machine"
+}

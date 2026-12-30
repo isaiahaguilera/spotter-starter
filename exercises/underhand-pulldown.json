@@ -1,0 +1,19 @@
+{
+  "cues": [
+    "Palms toward you, shoulder width",
+    "Pull to the upper chest"
+  ],
+  "demo": "https://musclewiki.com/exercise/underhand-pulldown",
+  "equipment": "Cable",
+  "id": "underhand-pulldown",
+  "muscle": "Lats, biceps",
+  "muscles": {
+    "primary": [
+      "lats"
+    ],
+    "secondary": [
+      "biceps"
+    ]
+  },
+  "name": "Underhand pulldown"
+}

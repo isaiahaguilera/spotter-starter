@@ -1,0 +1,19 @@
+{
+  "cues": [
+    "Lead with your elbows",
+    "Raise to shoulder height",
+    "Slow on the way down"
+  ],
+  "demo": "https://www.muscleandstrength.com/exercises/machine-lateral-raise.html",
+  "equipment": "Pin-stack machine",
+  "id": "lateral-machine",
+  "muscle": "Side shoulders",
+  "muscles": {
+    "primary": [
+      "side-delts"
+    ],
+    "secondary": []
+  },
+  "name": "Lateral raise machine",
+  "setup": "Seat so your shoulders line up with the machine's pivot, pads on the outside of your upper arms."
+}

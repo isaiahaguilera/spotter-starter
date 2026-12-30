@@ -1,0 +1,20 @@
+{
+  "cues": [
+    "Hips stay down",
+    "Curl up, lower slowly"
+  ],
+  "demo": "https://musclewiki.com/exercise/machine-hamstring-curl",
+  "equipment": "Machine",
+  "id": "lying-leg-curl",
+  "muscle": "Hamstrings",
+  "muscles": {
+    "primary": [
+      "hamstrings"
+    ],
+    "secondary": [
+      "calves"
+    ]
+  },
+  "name": "Lying leg curl",
+  "setup": "Knees just off the end of the pad. Ankle pad above the heels."
+}

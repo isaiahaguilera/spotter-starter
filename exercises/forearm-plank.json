@@ -1,0 +1,20 @@
+{
+  "cues": [
+    "Elbows under your shoulders",
+    "Squeeze your glutes, ribs down",
+    "Straight line from head to heels"
+  ],
+  "demo": "https://musclewiki.com/exercise/forearm-plank",
+  "equipment": "Floor",
+  "id": "forearm-plank",
+  "muscle": "Core",
+  "muscles": {
+    "primary": [
+      "abs"
+    ],
+    "secondary": [
+      "obliques"
+    ]
+  },
+  "name": "Forearm plank"
+}

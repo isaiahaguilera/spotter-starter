@@ -1,0 +1,18 @@
+{
+  "cues": [
+    "Strap on the leg closest to the pulley",
+    "Sweep the leg across your body",
+    "Hold the machine for balance; reps are per leg"
+  ],
+  "demo": "https://musclewiki.com/exercise/cable-standing-hip-adduction",
+  "equipment": "Cable with ankle strap",
+  "id": "cable-adduction",
+  "muscle": "Inner thighs (hip stability)",
+  "muscles": {
+    "primary": [
+      "adductors"
+    ],
+    "secondary": []
+  },
+  "name": "Cable hip adduction"
+}

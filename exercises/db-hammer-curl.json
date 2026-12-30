@@ -1,0 +1,20 @@
+{
+  "cues": [
+    "Elbows stay pinned at your sides",
+    "Curl up without swinging",
+    "Lower slowly"
+  ],
+  "demo": "https://musclewiki.com/exercise/dumbbell-hammer-curl",
+  "equipment": "Dumbbells",
+  "id": "db-hammer-curl",
+  "muscle": "Biceps, forearms",
+  "muscles": {
+    "primary": [
+      "biceps",
+      "forearms"
+    ],
+    "secondary": []
+  },
+  "name": "Hammer curl",
+  "setup": "Stand tall, dumbbells at your sides, palms facing in."
+}

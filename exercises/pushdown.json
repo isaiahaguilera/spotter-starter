@@ -1,0 +1,19 @@
+{
+  "cues": [
+    "Elbows pinned at your sides",
+    "Spread the rope at the bottom",
+    "Only your forearms move"
+  ],
+  "demo": "https://musclewiki.com/exercise/cable-rope-pushdown",
+  "equipment": "Cable",
+  "id": "pushdown",
+  "muscle": "Triceps",
+  "muscles": {
+    "primary": [
+      "triceps"
+    ],
+    "secondary": []
+  },
+  "name": "Rope pushdown",
+  "setup": "Rope on the high pulley."
+}

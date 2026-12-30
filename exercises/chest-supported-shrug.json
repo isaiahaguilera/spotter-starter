@@ -1,0 +1,22 @@
+{
+  "cues": [
+    "Squeeze your shoulder blades back and together, not up toward your ears",
+    "Arms stay straight; it's a small movement",
+    "Pause a second, then lower slowly"
+  ],
+  "demo": "https://musclewiki.com/exercise/dumbbell-laying-silverback-shrug",
+  "equipment": "Dumbbells and incline bench",
+  "id": "chest-supported-shrug",
+  "muscle": "Middle traps, upper back",
+  "muscles": {
+    "primary": [
+      "traps"
+    ],
+    "secondary": [
+      "upper-back",
+      "rear-delts"
+    ]
+  },
+  "name": "Chest-supported shrug",
+  "setup": "Incline bench at about 30 to 45 degrees. Lie chest-down, feet planted, dumbbells hanging straight down."
+}

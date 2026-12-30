@@ -1,0 +1,13 @@
+{
+  "activity": "airbike",
+  "cardio": true,
+  "cues": [
+    "The harder you push, the harder it gets",
+    "Drive with your arms too"
+  ],
+  "equipment": "Cardio",
+  "id": "cardio-airbike",
+  "muscle": "Heart and lungs",
+  "name": "Air bike",
+  "setup": "Seat at hip height."
+}

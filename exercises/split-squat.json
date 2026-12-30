@@ -1,0 +1,22 @@
+{
+  "cues": [
+    "Drop the back knee straight down",
+    "Front foot flat, push through the whole foot",
+    "Reps are per leg"
+  ],
+  "demo": "https://musclewiki.com/exercise/split-squat",
+  "equipment": "Bodyweight or dumbbells",
+  "id": "split-squat",
+  "muscle": "Quads, glutes",
+  "muscles": {
+    "primary": [
+      "quads",
+      "glutes"
+    ],
+    "secondary": [
+      "adductors"
+    ]
+  },
+  "name": "Split squat",
+  "setup": "Long stance, like a lunge you never step out of. Hold a rack or bench for balance if needed."
+}

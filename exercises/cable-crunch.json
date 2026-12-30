@@ -1,0 +1,20 @@
+{
+  "cues": [
+    "Kneel, rope beside your head",
+    "Curl your ribs toward your hips",
+    "Hips stay still"
+  ],
+  "demo": "https://musclewiki.com/exercise/cable-rope-kneeling-crunch",
+  "equipment": "Cable with rope",
+  "id": "cable-crunch",
+  "muscle": "Abs",
+  "muscles": {
+    "primary": [
+      "abs"
+    ],
+    "secondary": [
+      "obliques"
+    ]
+  },
+  "name": "Kneeling cable crunch"
+}

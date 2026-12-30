@@ -1,0 +1,18 @@
+{
+  "cues": [
+    "Curl down and squeeze for a beat",
+    "Control the return; don't let the stack slam"
+  ],
+  "demo": "https://musclewiki.com/exercise/machine-seated-leg-curl",
+  "equipment": "Pin-stack machine",
+  "id": "seated-leg-curl",
+  "muscle": "Hamstrings",
+  "muscles": {
+    "primary": [
+      "hamstrings"
+    ],
+    "secondary": []
+  },
+  "name": "Seated leg curl",
+  "setup": "Knee lined up with the pivot. Lap pad snug on your thighs."
+}

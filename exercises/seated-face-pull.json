@@ -1,0 +1,20 @@
+{
+  "cues": [
+    "Sit tall",
+    "Pull toward your forehead, hands apart"
+  ],
+  "demo": "https://musclewiki.com/exercise/cable-seated-rope-face-pull",
+  "equipment": "Cable with rope",
+  "id": "seated-face-pull",
+  "muscle": "Rear shoulders, rotator cuff",
+  "muscles": {
+    "primary": [
+      "rear-delts"
+    ],
+    "secondary": [
+      "upper-back",
+      "traps"
+    ]
+  },
+  "name": "Seated rope face pull"
+}

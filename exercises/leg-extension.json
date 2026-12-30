@@ -1,0 +1,18 @@
+{
+  "cues": [
+    "Straighten your legs and squeeze for a beat",
+    "Lower slowly"
+  ],
+  "demo": "https://musclewiki.com/exercise/machine-leg-extension",
+  "equipment": "Pin-stack machine",
+  "id": "leg-extension",
+  "muscle": "Quads",
+  "muscles": {
+    "primary": [
+      "quads"
+    ],
+    "secondary": []
+  },
+  "name": "Leg extension",
+  "setup": "Knee lined up with the machine's pivot. Ankle pad just above the feet."
+}

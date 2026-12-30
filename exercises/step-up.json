@@ -1,0 +1,22 @@
+{
+  "cues": [
+    "Whole foot on the box, push through it to stand up",
+    "Step down slowly; no jumping off",
+    "Reps are per leg"
+  ],
+  "demo": "https://musclewiki.com/exercise/dumbbell-step-up",
+  "equipment": "Box or bench, dumbbells optional",
+  "id": "step-up",
+  "muscle": "Quads, glutes",
+  "muscles": {
+    "primary": [
+      "quads",
+      "glutes"
+    ],
+    "secondary": [
+      "hamstrings"
+    ]
+  },
+  "name": "Step-up",
+  "setup": "Start with a low box and just your bodyweight."
+}

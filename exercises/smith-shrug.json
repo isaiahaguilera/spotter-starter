@@ -1,0 +1,21 @@
+{
+  "cues": [
+    "Shrug straight up; no rolling",
+    "Pause at the top",
+    "Hook it back up standing tall"
+  ],
+  "demo": "https://www.muscleandstrength.com/exercises/smith-machine-shrug.html",
+  "equipment": "Smith machine",
+  "id": "smith-shrug",
+  "muscle": "Traps",
+  "muscles": {
+    "primary": [
+      "traps"
+    ],
+    "secondary": [
+      "forearms"
+    ]
+  },
+  "name": "Smith machine shrug",
+  "setup": "Set the hooks so the bar sits at mid-thigh, then unhook it standing tall. Log only the plates you add."
+}

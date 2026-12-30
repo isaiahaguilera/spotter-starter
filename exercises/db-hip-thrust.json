@@ -1,0 +1,20 @@
+{
+  "cues": [
+    "Chin tucked, ribs down",
+    "Squeeze at the top for a beat"
+  ],
+  "demo": "https://musclewiki.com/exercise/dumbbell-hip-thrust",
+  "equipment": "Dumbbell and bench",
+  "id": "db-hip-thrust",
+  "muscle": "Glutes",
+  "muscles": {
+    "primary": [
+      "glutes"
+    ],
+    "secondary": [
+      "hamstrings"
+    ]
+  },
+  "name": "Dumbbell hip thrust",
+  "setup": "Upper back on a flat bench, one dumbbell across your hips."
+}

@@ -1,0 +1,22 @@
+{
+  "cues": [
+    "Reach the opposite arm and leg out long",
+    "Keep your back flat and hips level",
+    "Pause, then switch; reps are per side"
+  ],
+  "demo": "https://musclewiki.com/exercise/bird-dog",
+  "equipment": "Floor",
+  "id": "bird-dog",
+  "muscle": "Core, low back control",
+  "muscles": {
+    "primary": [
+      "abs",
+      "lower-back"
+    ],
+    "secondary": [
+      "glutes"
+    ]
+  },
+  "name": "Bird dog",
+  "setup": "Hands under your shoulders, knees under your hips."
+}

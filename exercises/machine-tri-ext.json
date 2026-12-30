@@ -1,0 +1,17 @@
+{
+  "cues": [
+    "Elbows lined up with the pivot",
+    "Extend fully, return slowly"
+  ],
+  "demo": "https://musclewiki.com/exercise/machine-overhead-tricep-extension",
+  "equipment": "Machine",
+  "id": "machine-tri-ext",
+  "muscle": "Triceps",
+  "muscles": {
+    "primary": [
+      "triceps"
+    ],
+    "secondary": []
+  },
+  "name": "Triceps extension machine"
+}

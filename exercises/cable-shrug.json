@@ -1,0 +1,20 @@
+{
+  "cues": [
+    "Shrug up and slightly in toward your ears",
+    "Squeeze, then lower all the way down"
+  ],
+  "demo": "https://musclewiki.com/exercise/cable-30-degree-shrug",
+  "equipment": "Cable crossover",
+  "id": "cable-shrug",
+  "muscle": "Traps",
+  "muscles": {
+    "primary": [
+      "traps"
+    ],
+    "secondary": [
+      "forearms"
+    ]
+  },
+  "name": "Cable shrug",
+  "setup": "Both pulleys all the way down, a handle on each. Stand centered between them, arms hanging. The weight is per side."
+}

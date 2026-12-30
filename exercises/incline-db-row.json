@@ -1,0 +1,23 @@
+{
+  "cues": [
+    "Pull the dumbbells to your ribs",
+    "Squeeze your shoulder blades",
+    "Chest stays on the bench"
+  ],
+  "demo": "https://musclewiki.com/exercise/dumbbell-laying-incline-row",
+  "equipment": "Dumbbells and incline bench",
+  "id": "incline-db-row",
+  "muscle": "Mid back, lats",
+  "muscles": {
+    "primary": [
+      "upper-back",
+      "lats"
+    ],
+    "secondary": [
+      "rear-delts",
+      "biceps"
+    ]
+  },
+  "name": "Incline dumbbell row",
+  "setup": "Lie chest-down on a bench set to about 30°."
+}

@@ -1,0 +1,21 @@
+{
+  "cues": [
+    "Hands about shoulder-width",
+    "Pull the bar to your upper chest",
+    "Slow on the way up"
+  ],
+  "demo": "https://musclewiki.com/exercise/narrow-pulldown",
+  "equipment": "Cable with straight bar",
+  "id": "close-grip-pulldown",
+  "muscle": "Lats, upper back",
+  "muscles": {
+    "primary": [
+      "lats"
+    ],
+    "secondary": [
+      "biceps",
+      "upper-back"
+    ]
+  },
+  "name": "Close-grip pulldown"
+}

@@ -1,0 +1,20 @@
+{
+  "cues": [
+    "Shorter range than two legs is fine",
+    "Hips stay on the pad",
+    "Reps are per leg"
+  ],
+  "demo": "https://musclewiki.com/exercise/machine-single-leg-leg-press",
+  "equipment": "Plate-loaded machine",
+  "id": "single-leg-press",
+  "muscle": "Quads, glutes",
+  "muscles": {
+    "primary": [
+      "quads",
+      "glutes"
+    ],
+    "secondary": []
+  },
+  "name": "Single-leg leg press",
+  "setup": "Same setup as the leg press, one foot centered on the platform."
+}

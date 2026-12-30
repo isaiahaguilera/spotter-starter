@@ -1,0 +1,22 @@
+{
+  "cues": [
+    "Shoulder blades pinched and down",
+    "Lower to the upper chest",
+    "Press up and slightly in"
+  ],
+  "demo": "https://musclewiki.com/exercise/dumbbell-incline-bench-press",
+  "equipment": "Dumbbells and incline bench",
+  "id": "incline-db-press",
+  "muscle": "Upper chest, shoulders",
+  "muscles": {
+    "primary": [
+      "chest"
+    ],
+    "secondary": [
+      "front-delts",
+      "triceps"
+    ]
+  },
+  "name": "Incline dumbbell press",
+  "setup": "Bench at about 30° (second or third notch)."
+}

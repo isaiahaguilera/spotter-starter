@@ -1,0 +1,21 @@
+{
+  "cues": [
+    "Press up without arching",
+    "Slow on the way down"
+  ],
+  "demo": "https://musclewiki.com/exercise/machine-overhand-overhead-press",
+  "equipment": "Machine",
+  "id": "machine-ohp",
+  "muscle": "Shoulders, triceps",
+  "muscles": {
+    "primary": [
+      "front-delts"
+    ],
+    "secondary": [
+      "triceps",
+      "side-delts"
+    ]
+  },
+  "name": "Shoulder press machine",
+  "setup": "Seat so the handles start at shoulder height. Back on the pad."
+}

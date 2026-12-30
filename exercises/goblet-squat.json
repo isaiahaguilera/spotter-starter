@@ -1,0 +1,23 @@
+{
+  "cues": [
+    "Sit down between your hips, chest up",
+    "Heels stay down",
+    "Elbows inside the knees at the bottom"
+  ],
+  "demo": "https://musclewiki.com/exercise/dumbbell-goblet-squat",
+  "equipment": "Dumbbell",
+  "id": "goblet-squat",
+  "muscle": "Quads, glutes",
+  "muscles": {
+    "primary": [
+      "quads",
+      "glutes"
+    ],
+    "secondary": [
+      "adductors",
+      "abs"
+    ]
+  },
+  "name": "Goblet squat",
+  "setup": "Hold one dumbbell vertically against your chest."
+}

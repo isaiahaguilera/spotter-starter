@@ -1,0 +1,12 @@
+{
+  "activity": "other",
+  "cardio": true,
+  "cues": [
+    "Low impact, easy on your joints",
+    "Push through your whole foot"
+  ],
+  "equipment": "Cardio",
+  "id": "cardio-arc",
+  "muscle": "Heart and lungs",
+  "name": "Arc trainer"
+}

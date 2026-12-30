@@ -1,0 +1,21 @@
+{
+  "cues": [
+    "Arm nearly straight",
+    "Sweep back out to the side",
+    "Reps are per arm"
+  ],
+  "demo": "https://musclewiki.com/exercise/cable-high-single-arm-rear-delt-fly",
+  "equipment": "Cable",
+  "id": "cable-rear-delt-fly",
+  "muscle": "Rear shoulders",
+  "muscles": {
+    "primary": [
+      "rear-delts"
+    ],
+    "secondary": [
+      "upper-back"
+    ]
+  },
+  "name": "Cable rear delt fly",
+  "setup": "High pulley, no handle or a light one. Reach across your body to grab it."
+}

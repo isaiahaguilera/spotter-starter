@@ -1,0 +1,21 @@
+{
+  "cues": [
+    "Armpits snug on the pad",
+    "Curl up and squeeze, lower all the way slowly",
+    "Don't let your elbows lift off the pad"
+  ],
+  "demo": "https://www.muscleandstrength.com/exercises/ez-bar-preacher-curl.html",
+  "equipment": "EZ bar",
+  "id": "preacher-ez-curl",
+  "muscle": "Biceps",
+  "muscles": {
+    "primary": [
+      "biceps"
+    ],
+    "secondary": [
+      "forearms"
+    ]
+  },
+  "name": "Preacher curl (EZ bar)",
+  "setup": "Sit at the preacher bench with your armpits snug against the top of the pad. Use a fixed EZ bar or an empty one. Log the total weight."
+}

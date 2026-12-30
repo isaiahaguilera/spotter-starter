@@ -1,0 +1,21 @@
+{
+  "cues": [
+    "Chin tucked, ribs down",
+    "Drive your hips up and squeeze for a beat",
+    "Don't arch your low back at the top"
+  ],
+  "demo": "https://musclewiki.com/exercise/smith-machine-hip-thrust",
+  "equipment": "Smith machine and bench",
+  "id": "smith-hip-thrust",
+  "muscle": "Glutes",
+  "muscles": {
+    "primary": [
+      "glutes"
+    ],
+    "secondary": [
+      "hamstrings"
+    ]
+  },
+  "name": "Smith machine hip thrust",
+  "setup": "Upper back on a bench, pad on the bar across your hips. Log only the plates you add."
+}

@@ -1,0 +1,18 @@
+{
+  "cues": [
+    "Curl your ribs toward your hips",
+    "Exhale as you crunch",
+    "Slow on the way back"
+  ],
+  "demo": "https://musclewiki.com/exercise/machine-crunch",
+  "equipment": "Pin-stack machine",
+  "id": "ab-crunch-machine",
+  "muscle": "Abs",
+  "muscles": {
+    "primary": [
+      "abs"
+    ],
+    "secondary": []
+  },
+  "name": "Ab crunch machine"
+}

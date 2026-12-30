@@ -1,0 +1,21 @@
+{
+  "cues": [
+    "Shrug straight up; no rolling",
+    "Squeeze for a second at the top",
+    "Chin tucked"
+  ],
+  "demo": "https://musclewiki.com/exercise/dumbbell-seated-shrug",
+  "equipment": "Dumbbells and bench",
+  "id": "seated-db-shrug",
+  "muscle": "Traps",
+  "muscles": {
+    "primary": [
+      "traps"
+    ],
+    "secondary": [
+      "forearms"
+    ]
+  },
+  "name": "Seated dumbbell shrug",
+  "setup": "Sit tall on the end of a flat bench, dumbbells hanging at your sides."
+}

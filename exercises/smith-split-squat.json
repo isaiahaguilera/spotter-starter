@@ -1,0 +1,22 @@
+{
+  "cues": [
+    "Drop the back knee straight down",
+    "Front foot flat, push through the whole foot",
+    "Reps are per leg"
+  ],
+  "demo": "https://musclewiki.com/exercise/smith-machine-split-squat",
+  "equipment": "Smith machine",
+  "id": "smith-split-squat",
+  "muscle": "Quads, glutes",
+  "muscles": {
+    "primary": [
+      "quads",
+      "glutes"
+    ],
+    "secondary": [
+      "adductors"
+    ]
+  },
+  "name": "Smith machine split squat",
+  "setup": "Bar across your upper back, long stance like a lunge. Start with the bar only. Log only the plates you add."
+}

@@ -1,0 +1,24 @@
+{
+  "cues": [
+    "Brace before every rep",
+    "Soft knees, push your hips back",
+    "Slide the dumbbells down your thighs until the hamstrings are tight",
+    "Flat back the whole time; stop the set if your low back takes over"
+  ],
+  "demo": "https://musclewiki.com/exercise/dumbbell-romanian-deadlift",
+  "equipment": "Dumbbells",
+  "id": "db-rdl",
+  "muscle": "Hamstrings, glutes, low back",
+  "muscles": {
+    "primary": [
+      "hamstrings",
+      "glutes",
+      "lower-back"
+    ],
+    "secondary": [
+      "forearms"
+    ]
+  },
+  "name": "Dumbbell Romanian deadlift",
+  "setup": "Stand tall with a dumbbell in each hand in front of your thighs."
+}

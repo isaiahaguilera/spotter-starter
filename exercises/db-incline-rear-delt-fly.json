@@ -1,0 +1,21 @@
+{
+  "cues": [
+    "Slight bend in your elbows, lead with them",
+    "Raise out to the sides until your arms line up with your body",
+    "Light weight, no swinging"
+  ],
+  "demo": "https://www.muscleandstrength.com/exercises/dumbbell-reverse-fly-on-incline-bench.html",
+  "equipment": "Dumbbells",
+  "id": "db-incline-rear-delt-fly",
+  "muscle": "Rear shoulders, upper back",
+  "muscles": {
+    "primary": [
+      "rear-delts"
+    ],
+    "secondary": [
+      "upper-back"
+    ]
+  },
+  "name": "Incline rear delt fly",
+  "setup": "Bench at about 30 to 40 degrees. Lie chest-down, feet planted, arms hanging, palms facing each other."
+}

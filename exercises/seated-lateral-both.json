@@ -1,0 +1,19 @@
+{
+  "cues": [
+    "Both arms rise together, so your back stays balanced",
+    "Raise to shoulder height, leading with the elbows; hands never above them",
+    "Slow on the way down; no swinging"
+  ],
+  "demo": "https://www.muscleandstrength.com/exercises/seated-dumbbell-lateral-raise.html",
+  "equipment": "Dumbbells and bench",
+  "id": "seated-lateral-both",
+  "muscle": "Side shoulders",
+  "muscles": {
+    "primary": [
+      "side-delts"
+    ],
+    "secondary": []
+  },
+  "name": "Seated lateral raise (both arms)",
+  "setup": "Sit tall on the end of a flat bench, feet flat, a dumbbell in each hand at your sides."
+}

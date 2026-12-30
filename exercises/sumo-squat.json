@@ -1,0 +1,22 @@
+{
+  "cues": [
+    "Sit straight down, chest up",
+    "Knees track over your toes",
+    "Squeeze your glutes and inner thighs to stand"
+  ],
+  "demo": "https://musclewiki.com/exercise/dumbbell-sumo-squat",
+  "equipment": "Dumbbell",
+  "id": "sumo-squat",
+  "muscle": "Inner thighs, glutes, quads",
+  "muscles": {
+    "primary": [
+      "adductors",
+      "glutes"
+    ],
+    "secondary": [
+      "quads"
+    ]
+  },
+  "name": "Dumbbell sumo squat",
+  "setup": "Wide stance, toes turned out. Hold one dumbbell by the top end, hanging between your legs."
+}

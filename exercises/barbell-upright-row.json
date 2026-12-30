@@ -1,0 +1,22 @@
+{
+  "cues": [
+    "Lead with your elbows",
+    "Stop when your elbows reach shoulder height",
+    "Stop at any pinch"
+  ],
+  "demo": "https://musclewiki.com/exercise/barbell-upright-row",
+  "equipment": "Fixed barbell",
+  "id": "barbell-upright-row",
+  "muscle": "Side shoulders, traps",
+  "muscles": {
+    "primary": [
+      "side-delts"
+    ],
+    "secondary": [
+      "traps",
+      "front-delts"
+    ]
+  },
+  "name": "Barbell upright row",
+  "setup": "Use the lightest fixed barbell, lifted from a rack, not the floor. Hands wider than your shoulders. Log the total weight."
+}

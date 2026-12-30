@@ -1,0 +1,21 @@
+{
+  "cues": [
+    "Elbow under the shoulder",
+    "Straight line from head to feet",
+    "Time is per side"
+  ],
+  "demo": "https://musclewiki.com/exercise/elbow-side-plank",
+  "equipment": "Floor",
+  "id": "side-plank",
+  "muscle": "Core (obliques)",
+  "muscles": {
+    "primary": [
+      "obliques"
+    ],
+    "secondary": [
+      "abductors",
+      "abs"
+    ]
+  },
+  "name": "Side plank"
+}

@@ -1,0 +1,25 @@
+{
+  "cues": [
+    "Brace before every rep",
+    "Soft knees, push your hips back",
+    "Bar slides down your thighs, stop when the hamstrings are tight",
+    "Flat back the whole time; stop the set if your low back takes over"
+  ],
+  "demo": "https://musclewiki.com/exercise/barbell-romanian-deadlift",
+  "equipment": "Barbell",
+  "id": "barbell-rdl",
+  "muscle": "Hamstrings, glutes, low back",
+  "muscles": {
+    "primary": [
+      "hamstrings",
+      "glutes",
+      "lower-back"
+    ],
+    "secondary": [
+      "forearms",
+      "traps"
+    ]
+  },
+  "name": "Barbell Romanian deadlift",
+  "setup": "Take the bar from a rack set at mid-thigh, never off the floor."
+}

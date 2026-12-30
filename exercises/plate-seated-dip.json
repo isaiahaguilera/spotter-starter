@@ -1,0 +1,22 @@
+{
+  "cues": [
+    "Elbows close to your sides, pointing back",
+    "Press down until your arms are nearly straight",
+    "Come back up only until your upper arms are level with the floor. Any pinch in the front of the shoulder, stop the set"
+  ],
+  "demo": "https://musclewiki.com/exercise/machine-dips",
+  "equipment": "Plate-loaded machine",
+  "id": "plate-seated-dip",
+  "muscle": "Triceps, chest",
+  "muscles": {
+    "primary": [
+      "triceps"
+    ],
+    "secondary": [
+      "chest",
+      "front-delts"
+    ]
+  },
+  "name": "Seated dip machine (plate-loaded)",
+  "setup": "Set the seat so the handles start around your lower chest. Sit tall with your back against the pad. Count only the plates you load."
+}

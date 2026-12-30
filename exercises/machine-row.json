@@ -1,0 +1,23 @@
+{
+  "cues": [
+    "Chest stays on the pad",
+    "Pull to your lower ribs and squeeze your shoulder blades",
+    "Slow on the way back"
+  ],
+  "demo": "https://musclewiki.com/exercise/machine-seated-cable-row",
+  "equipment": "Pin-stack machine",
+  "id": "machine-row",
+  "muscle": "Mid back, lats",
+  "muscles": {
+    "primary": [
+      "upper-back",
+      "lats"
+    ],
+    "secondary": [
+      "biceps",
+      "rear-delts"
+    ]
+  },
+  "name": "Machine seated row",
+  "setup": "The pin-stack row with a chest pad. Seat so the handles line up with your lower chest."
+}

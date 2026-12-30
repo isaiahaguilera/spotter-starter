@@ -1,0 +1,19 @@
+{
+  "cues": [
+    "Elbows by your sides",
+    "Curl up, lower slowly"
+  ],
+  "demo": "https://musclewiki.com/exercise/cable-bar-curl",
+  "equipment": "Cable with bar",
+  "id": "cable-curl",
+  "muscle": "Biceps",
+  "muscles": {
+    "primary": [
+      "biceps"
+    ],
+    "secondary": [
+      "forearms"
+    ]
+  },
+  "name": "Cable curl"
+}

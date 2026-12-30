@@ -1,0 +1,22 @@
+{
+  "cues": [
+    "Lead with your elbows",
+    "Stop when your elbows reach shoulder height (the demo goes higher)",
+    "Stop at any pinch"
+  ],
+  "demo": "https://musclewiki.com/exercise/cable-upright-row",
+  "equipment": "Cable with bar",
+  "id": "cable-upright-row",
+  "muscle": "Side shoulders, traps",
+  "muscles": {
+    "primary": [
+      "side-delts"
+    ],
+    "secondary": [
+      "traps",
+      "front-delts"
+    ]
+  },
+  "name": "Cable upright row",
+  "setup": "Straight bar on the low pulley, hands wider than your shoulders."
+}

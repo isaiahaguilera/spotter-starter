@@ -1,0 +1,24 @@
+{
+  "assisted": true,
+  "cues": [
+    "Neutral grip if the machine has one",
+    "Pull your chest toward the bar",
+    "Lower all the way, slow, without dropping",
+    "Any pinch in the shoulder ends the set"
+  ],
+  "demo": "https://musclewiki.com/exercise/machine-assisted-pull-up",
+  "equipment": "Machine",
+  "id": "assisted-pullup",
+  "muscle": "Lats, biceps",
+  "muscles": {
+    "primary": [
+      "lats"
+    ],
+    "secondary": [
+      "biceps",
+      "upper-back"
+    ]
+  },
+  "name": "Assisted pull-up machine",
+  "setup": "Knees or feet on the pad. The weight you pick is help, so more weight makes it easier. Log the help weight."
+}

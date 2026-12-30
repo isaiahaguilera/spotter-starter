@@ -1,0 +1,20 @@
+{
+  "cues": [
+    "Strap on the leg farther from the pulley",
+    "Sweep the leg out to the side without leaning",
+    "Hold the machine for balance; reps are per leg"
+  ],
+  "demo": "https://musclewiki.com/exercise/cable-standing-hip-abduction",
+  "equipment": "Cable with ankle strap",
+  "id": "cable-abduction",
+  "muscle": "Glute medius (hip stability)",
+  "muscles": {
+    "primary": [
+      "abductors"
+    ],
+    "secondary": [
+      "glutes"
+    ]
+  },
+  "name": "Cable hip abduction"
+}

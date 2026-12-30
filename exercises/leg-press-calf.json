@@ -1,0 +1,18 @@
+{
+  "cues": [
+    "Slow full stretch",
+    "Push through the balls of your feet and pause"
+  ],
+  "demo": "https://musclewiki.com/exercise/machine-horizontal-leg-press-calf-raise",
+  "equipment": "Plate-loaded machine",
+  "id": "leg-press-calf",
+  "muscle": "Calves",
+  "muscles": {
+    "primary": [
+      "calves"
+    ],
+    "secondary": []
+  },
+  "name": "Leg press calf raise",
+  "setup": "On the leg press, balls of your feet on the bottom edge of the platform, legs straight but not locked. Keep the safety handles on."
+}

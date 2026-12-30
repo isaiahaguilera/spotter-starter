@@ -1,0 +1,19 @@
+{
+  "cues": [
+    "Let the dumbbell roll to your fingers",
+    "Curl your wrist all the way up",
+    "Full range beats more weight"
+  ],
+  "demo": "https://musclewiki.com/exercise/dumbbell-wrist-curl",
+  "equipment": "Dumbbells and bench",
+  "id": "db-wrist-curl",
+  "muscle": "Forearms",
+  "muscles": {
+    "primary": [
+      "forearms"
+    ],
+    "secondary": []
+  },
+  "name": "Dumbbell wrist curl",
+  "setup": "Sit with your forearms on your thighs or a bench, palms up, wrists just past the edge."
+}

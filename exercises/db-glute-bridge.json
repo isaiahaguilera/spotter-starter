@@ -1,0 +1,21 @@
+{
+  "cues": [
+    "Ribs down",
+    "Drive your hips up and squeeze for a beat",
+    "Lower slowly"
+  ],
+  "demo": "https://musclewiki.com/exercise/dumbbell-glute-bridge",
+  "equipment": "Dumbbell",
+  "id": "db-glute-bridge",
+  "muscle": "Glutes",
+  "muscles": {
+    "primary": [
+      "glutes"
+    ],
+    "secondary": [
+      "hamstrings"
+    ]
+  },
+  "name": "Dumbbell glute bridge",
+  "setup": "Lie on the floor, knees bent, feet flat. One dumbbell across your hips."
+}

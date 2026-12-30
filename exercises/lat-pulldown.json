@@ -1,0 +1,22 @@
+{
+  "cues": [
+    "Lean back slightly, chest up",
+    "Pull the bar to your upper chest",
+    "Drive your elbows down toward your back pockets"
+  ],
+  "demo": "https://musclewiki.com/exercise/machine-pulldown",
+  "equipment": "Cable or machine",
+  "id": "lat-pulldown",
+  "muscle": "Lats, upper back",
+  "muscles": {
+    "primary": [
+      "lats"
+    ],
+    "secondary": [
+      "biceps",
+      "upper-back"
+    ]
+  },
+  "name": "Lat pulldown",
+  "setup": "Thigh pad snug. Hands a little wider than your shoulders."
+}

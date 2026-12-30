@@ -1,0 +1,22 @@
+{
+  "cues": [
+    "Start at ear height, palms forward",
+    "Ribs down; don't arch your low back",
+    "Press up and slightly in"
+  ],
+  "demo": "https://musclewiki.com/exercise/dumbbell-seated-overhead-press",
+  "equipment": "Dumbbells and upright bench",
+  "id": "db-ohp",
+  "muscle": "Shoulders, triceps",
+  "muscles": {
+    "primary": [
+      "front-delts"
+    ],
+    "secondary": [
+      "triceps",
+      "side-delts"
+    ]
+  },
+  "name": "Seated dumbbell shoulder press",
+  "setup": "Bench upright, back against the pad."
+}

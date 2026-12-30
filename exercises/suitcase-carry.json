@@ -1,0 +1,23 @@
+{
+  "cues": [
+    "Stay level: don't lean toward or away from the weight",
+    "Ribs down, brace your stomach",
+    "Switch hands each round"
+  ],
+  "demo": "https://www.muscleandstrength.com/exercises/dumbbell-suitcase-carry",
+  "equipment": "Dumbbell",
+  "id": "suitcase-carry",
+  "muscle": "Core, grip, hips",
+  "muscles": {
+    "primary": [
+      "obliques",
+      "forearms"
+    ],
+    "secondary": [
+      "abs",
+      "abductors"
+    ]
+  },
+  "name": "Suitcase carry",
+  "setup": "One dumbbell in one hand at your side. Stand tall and walk."
+}

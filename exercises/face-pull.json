@@ -1,0 +1,22 @@
+{
+  "cues": [
+    "Pull toward your forehead, hands apart",
+    "Finish with thumbs pointing back",
+    "Light and smooth; this is shoulder-health work"
+  ],
+  "demo": "https://musclewiki.com/exercise/machine-face-pulls",
+  "equipment": "Cable with rope",
+  "id": "face-pull",
+  "muscle": "Rear shoulders, rotator cuff",
+  "muscles": {
+    "primary": [
+      "rear-delts"
+    ],
+    "secondary": [
+      "upper-back",
+      "traps"
+    ]
+  },
+  "name": "Face pull",
+  "setup": "Rope at face height or slightly above."
+}

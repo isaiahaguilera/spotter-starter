@@ -1,0 +1,21 @@
+{
+  "cues": [
+    "Squeeze the dumbbells together the whole time",
+    "Elbows tucked, lower to your chest",
+    "Press straight up, keep them touching"
+  ],
+  "demo": "https://musclewiki.com/exercise/dumbbell-squeeze-press",
+  "equipment": "Dumbbells",
+  "id": "db-squeeze-press",
+  "muscle": "Chest, triceps",
+  "muscles": {
+    "primary": [
+      "chest"
+    ],
+    "secondary": [
+      "triceps"
+    ]
+  },
+  "name": "Dumbbell squeeze press",
+  "setup": "Lie flat on a bench, feet planted. Hold the dumbbells together over your chest, palms facing each other."
+}

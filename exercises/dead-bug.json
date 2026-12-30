@@ -1,0 +1,21 @@
+{
+  "cues": [
+    "Low back pressed into the floor",
+    "Slowly reach the opposite arm and leg out",
+    "Exhale as you reach; reps are per side"
+  ],
+  "demo": "https://musclewiki.com/exercise/dead-bug",
+  "equipment": "Floor",
+  "id": "dead-bug",
+  "muscle": "Core (anti-extension)",
+  "muscles": {
+    "primary": [
+      "abs"
+    ],
+    "secondary": [
+      "obliques"
+    ]
+  },
+  "name": "Dead bug",
+  "setup": "On your back, arms up, knees bent at 90° above your hips."
+}

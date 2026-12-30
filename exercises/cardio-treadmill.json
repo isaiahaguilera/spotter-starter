@@ -1,0 +1,13 @@
+{
+  "activity": "treadmill",
+  "cardio": true,
+  "cues": [
+    "Keep the incline moderate",
+    "Let go of the rails"
+  ],
+  "equipment": "Cardio",
+  "id": "cardio-treadmill",
+  "muscle": "Heart and lungs",
+  "name": "Treadmill walk",
+  "setup": "The incline does the work."
+}

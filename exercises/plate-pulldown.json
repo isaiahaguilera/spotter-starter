@@ -1,0 +1,22 @@
+{
+  "cues": [
+    "Pull your shoulder blades down first, then your elbows",
+    "Elbows come down to your sides",
+    "Let your arms go all the way up between reps, slowly"
+  ],
+  "demo": "https://musclewiki.com/exercise/machine-plate-loaded-pulldown",
+  "equipment": "Plate-loaded machine",
+  "id": "plate-pulldown",
+  "muscle": "Lats, upper back",
+  "muscles": {
+    "primary": [
+      "lats"
+    ],
+    "secondary": [
+      "biceps",
+      "upper-back"
+    ]
+  },
+  "name": "Plate-loaded lat pulldown",
+  "setup": "Knees snug under the pad. Count only the plates you load."
+}

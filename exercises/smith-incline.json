@@ -1,0 +1,21 @@
+{
+  "cues": [
+    "Bar touches the upper chest",
+    "Press straight up"
+  ],
+  "demo": "https://musclewiki.com/exercise/smith-machine-incline-bench-press",
+  "equipment": "Smith machine",
+  "id": "smith-incline",
+  "muscle": "Upper chest, shoulders",
+  "muscles": {
+    "primary": [
+      "chest"
+    ],
+    "secondary": [
+      "front-delts",
+      "triceps"
+    ]
+  },
+  "name": "Smith machine incline press",
+  "setup": "Incline bench at about 30°. Log only the plates you add."
+}

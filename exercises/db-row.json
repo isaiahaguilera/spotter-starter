@@ -1,0 +1,23 @@
+{
+  "cues": [
+    "Pull the dumbbell toward your hip",
+    "Elbow close to your body",
+    "No twisting; reps are per arm"
+  ],
+  "demo": "https://musclewiki.com/exercise/dumbbell-single-arm-row",
+  "equipment": "Dumbbell and flat bench",
+  "id": "db-row",
+  "muscle": "Lats, mid back",
+  "muscles": {
+    "primary": [
+      "lats",
+      "upper-back"
+    ],
+    "secondary": [
+      "biceps",
+      "rear-delts"
+    ]
+  },
+  "name": "Single-arm dumbbell row",
+  "setup": "One knee and one hand on a flat bench, back flat."
+}

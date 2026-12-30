@@ -1,0 +1,19 @@
+{
+  "cues": [
+    "Back on the pad",
+    "Curl up, lower slowly"
+  ],
+  "demo": "https://musclewiki.com/exercise/dumbbell-seated-curl",
+  "equipment": "Dumbbells and bench",
+  "id": "seated-db-curl",
+  "muscle": "Biceps",
+  "muscles": {
+    "primary": [
+      "biceps"
+    ],
+    "secondary": [
+      "forearms"
+    ]
+  },
+  "name": "Seated dumbbell curl"
+}

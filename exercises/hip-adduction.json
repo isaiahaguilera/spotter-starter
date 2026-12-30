@@ -1,0 +1,19 @@
+{
+  "cues": [
+    "Squeeze the pads together and pause",
+    "Slow on the way back out",
+    "Stop the stretch before it pinches"
+  ],
+  "demo": "https://musclewiki.com/exercise/machine-hip-adduction",
+  "equipment": "Pin-stack machine",
+  "id": "hip-adduction",
+  "muscle": "Inner thighs (hip stability)",
+  "muscles": {
+    "primary": [
+      "adductors"
+    ],
+    "secondary": []
+  },
+  "name": "Inner thigh machine",
+  "setup": "Sit tall with your legs as wide as is comfortable to start."
+}

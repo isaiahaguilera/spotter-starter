@@ -1,0 +1,12 @@
+{
+  "activity": "other",
+  "cardio": true,
+  "cues": [
+    "Hinge at the hips and pull down with your whole body",
+    "Brace like a light deadlift"
+  ],
+  "equipment": "Cardio",
+  "id": "cardio-skierg",
+  "muscle": "Heart and lungs",
+  "name": "Ski erg"
+}

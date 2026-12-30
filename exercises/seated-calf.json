@@ -1,0 +1,18 @@
+{
+  "cues": [
+    "Slow full stretch at the bottom",
+    "Rise as high as you can and pause"
+  ],
+  "demo": "https://musclewiki.com/exercise/machine-seated-calf-raises",
+  "equipment": "Plate-loaded machine",
+  "id": "seated-calf",
+  "muscle": "Calves",
+  "muscles": {
+    "primary": [
+      "calves"
+    ],
+    "secondary": []
+  },
+  "name": "Seated calf raise",
+  "setup": "Pad on your lower thighs, balls of your feet on the edge of the step."
+}

@@ -1,0 +1,23 @@
+{
+  "cues": [
+    "Squeeze the glute of the down knee",
+    "Press up and forward along the bar's path",
+    "Reps are per arm"
+  ],
+  "demo": "https://musclewiki.com/exercise/landmine-half-kneeling-single-arm-overhead-press",
+  "equipment": "Landmine and barbell",
+  "id": "landmine-press",
+  "muscle": "Shoulders, upper chest",
+  "muscles": {
+    "primary": [
+      "front-delts"
+    ],
+    "secondary": [
+      "chest",
+      "triceps",
+      "obliques"
+    ]
+  },
+  "name": "Half-kneeling landmine press",
+  "setup": "Kneel on the knee on the same side as the pressing arm. Start with the bar only. Log only the plates you add."
+}

@@ -1,0 +1,19 @@
+{
+  "cues": [
+    "Chin tucked, ribs down",
+    "Squeeze at the top for a beat"
+  ],
+  "demo": "https://musclewiki.com/exercise/machine-plate-loaded-hip-thrust",
+  "equipment": "Plate-loaded machine",
+  "id": "plate-hip-thrust",
+  "muscle": "Glutes",
+  "muscles": {
+    "primary": [
+      "glutes"
+    ],
+    "secondary": [
+      "hamstrings"
+    ]
+  },
+  "name": "Plate-loaded hip thrust"
+}

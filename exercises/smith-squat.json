@@ -1,0 +1,22 @@
+{
+  "cues": [
+    "Brace before every rep",
+    "Sit down until your thighs are about parallel",
+    "Stop the set if your low back starts doing the work"
+  ],
+  "demo": "https://musclewiki.com/exercise/smith-machine-squat",
+  "equipment": "Smith machine",
+  "id": "smith-squat",
+  "muscle": "Quads, glutes",
+  "muscles": {
+    "primary": [
+      "quads",
+      "glutes"
+    ],
+    "secondary": [
+      "adductors"
+    ]
+  },
+  "name": "Smith machine squat",
+  "setup": "Bar across your upper back, feet a little in front of the bar, shoulder-width. Log only the plates you add."
+}
