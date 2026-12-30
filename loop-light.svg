@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 250" role="img" aria-label="You train, it saves to your repo, your coach reads it, and the next plan comes back." font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif">
+<rect width="900" height="250" rx="18" fill="#f6f8fa"/>
+<rect x="22" y="34" width="202" height="132" rx="14" fill="#ffffff" stroke="#d0d7de"/>
+<circle cx="50" cy="64" r="14" fill="#c6f432"/><text x="50" y="69" font-size="15" font-weight="700" text-anchor="middle" fill="#0b1005">1</text>
+<text x="74" y="70" font-size="16" font-weight="700" fill="#0a0e13">You train</text>
+<text x="38" y="110" font-size="14" fill="#57606a">Log sets on your phone,</text><text x="38" y="131" font-size="14" fill="#57606a">even with no signal</text>
+<path d="M226 100h9m-5-5 5 5-5 5" fill="none" stroke="#6a8a00" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="240" y="34" width="202" height="132" rx="14" fill="#ffffff" stroke="#d0d7de"/>
+<circle cx="268" cy="64" r="14" fill="#c6f432"/><text x="268" y="69" font-size="15" font-weight="700" text-anchor="middle" fill="#0b1005">2</text>
+<text x="292" y="70" font-size="16" font-weight="700" fill="#0a0e13">It saves</text>
+<text x="256" y="110" font-size="14" fill="#57606a">Workouts go to your own</text><text x="256" y="131" font-size="14" fill="#57606a">private GitHub repo</text>
+<path d="M444 100h9m-5-5 5 5-5 5" fill="none" stroke="#6a8a00" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="458" y="34" width="202" height="132" rx="14" fill="#ffffff" stroke="#d0d7de"/>
+<circle cx="486" cy="64" r="14" fill="#c6f432"/><text x="486" y="69" font-size="15" font-weight="700" text-anchor="middle" fill="#0b1005">3</text>
+<text x="510" y="70" font-size="16" font-weight="700" fill="#0a0e13">Your coach reads</text>
+<text x="474" y="110" font-size="14" fill="#57606a">Your AI agent reviews</text><text x="474" y="131" font-size="14" fill="#57606a">sets, notes and pain</text>
+<path d="M662 100h9m-5-5 5 5-5 5" fill="none" stroke="#6a8a00" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="676" y="34" width="202" height="132" rx="14" fill="#ffffff" stroke="#d0d7de"/>
+<circle cx="704" cy="64" r="14" fill="#c6f432"/><text x="704" y="69" font-size="15" font-weight="700" text-anchor="middle" fill="#0b1005">4</text>
+<text x="728" y="70" font-size="16" font-weight="700" fill="#0a0e13">The next plan</text>
+<text x="692" y="110" font-size="14" fill="#57606a">New weights land on</text><text x="692" y="131" font-size="14" fill="#57606a">your phone by themselves</text>
+<path d="M777 166v26a14 14 0 0 1-14 14H137a14 14 0 0 1-14-14v-20m-6 6 6-6 6 6" fill="none" stroke="#6a8a00" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="372" y="193" width="156" height="26" fill="#f6f8fa"/><text x="450" y="211" font-size="14" font-weight="600" text-anchor="middle" fill="#0a0e13">and round again</text></svg>
