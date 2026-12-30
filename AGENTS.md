@@ -50,7 +50,7 @@ don't change, including ones you don't know. Never rename a field; add new ones 
   `barbell-*` exercise with `load` "plates") counts the whole weight, bar included: 135 is a 45 lb bar with 45 a side.
   Dumbbells are per dumbbell. A fixed bar is its total. The plates their gym has, per side, are in `profile.json`
   `plates`, in steps of 0.5 lb.
-- **`plan/<day>.json`** (yours): `format: 1`, `title` and `focus` for the day ("Day A", "Full body"), and `items[]` of
+- **`plan/<day>.json`** (yours): `format: 1`, `title` and `focus` for the day (`title` "Day A", `focus` "Full body"; keep `title` to 14 characters: it goes on the Start button. What the day works goes in `focus`, never in both), and `items[]` of
   slots: `exId`, `slot` (its name, "Legs"), `sets` (1 to 10), `unit` (reps, sec, min), `load` (plates, stack, each, db, bw, lb, cardio), `repLow`,
   `repHigh`, `weight`, `reps` (what the app pre-fills next; leave it out to start at the bottom of the range), `role`
   (anchor, accessory, core, cardio), `rir` (reps left: "1-2", "3+" or ""), `rest` in seconds, `warm` (warm-up sets), `note`, `alts[]` (other options in
@@ -230,6 +230,7 @@ for a stall of three sessions, pain, or boredom they tell you about.
 5. Write your files: `plan/*`, `meta/state.json`, `flags.json`, one `changes/c<yyyymmdd>.json` (a second one that day:
    `c<yyyymmdd>b.json`), and `meta/review.json` with `reviewedCommit` set to the commit you reviewed.
 6. Run `node scripts/check-plan.mjs .` and fix everything it reports that isn't a warning. Never push a failing check.
+   Fix the warning about a day's `title` being too long too: shorten it, and leave the rest to `focus`.
 7. Commit as `Update <Name> <yyyy-mm-dd>: <summary>` and `git push origin HEAD:main`. If it's refused because the phone
    uploaded meanwhile, pull again, review what arrived, set `reviewedCommit` and `reviewedThrough` again to cover it (or the
    next update would progress it a second time), run the checker, and push again. If you can't push to `main` at all, push a

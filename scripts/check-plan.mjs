@@ -280,7 +280,12 @@ for (const person of people) {
     const v = json[path];
     planKeys.add(key);
     if (!isObj(v)) continue;   // said above
-    if (!isStr(v.title) || v.title === "") add(path, "needs a title");
+    const title = isStr(v.title) ? v.title : "", focus = isStr(v.focus) ? v.focus : "";
+    if (title === "") add(path, "needs a title");
+    // A quick day's name shows in a list, not on a button.
+    if (key !== "cardioday" && v.kind !== "quick" && (title.length > 14 || (focus !== "" && title !== focus && title.includes(focus)))) {
+      add(path, "title is too long for the Start button: 14 characters at most, and what the day works goes in focus", true);
+    }
     if (present(v.format) && v.format !== 1) add(path, "format must be 1");
     if (key === "cardioday") {
       if (!Array.isArray(v.options) || !v.options.length) add(path, "needs options");
