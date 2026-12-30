@@ -75,7 +75,8 @@ don't change, including ones you don't know. Never rename a field; add new ones 
   `repHigh`, `weight`, `reps` (what the app pre-fills next; leave it out to start at the bottom of the range), `role`
   (anchor, accessory, core, cardio), `rir` (reps left: "1-2", "3+" or ""), `rest` in seconds, `warm` (warm-up sets), `note`, `alts[]` (other options in
   the slot: always `exId`, `weight` and `load`, plus the fields that differ), and optional `rotate` (true: the options
-  take turns), `perSide` (true: reps are per side), `group`, `swapOnly`, `catchUp`, `superset`.
+  take turns), `perSide` (true: reps are per side), `group`, `swapOnly`, `catchUp`, `superset`
+  (the app doesn't show pairs, so don't offer them).
   - **`needsWeight: true`** when nobody knows the starting weight. Set `weight` to 0 (a barbell lift: 45, the bar). The app
     asks for it, and starts from what they used after that. Take it off when you write a real weight.
   - Cardio items: `unit` "min", `load` "cardio", `setPlan[]` of `{min, effort, note}` (effort `chat`, `sentences` or

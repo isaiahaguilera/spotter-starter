@@ -82,7 +82,11 @@ tell me which day I'll see next in Spotter.
 
 Already lifting? Your coach has a fuller week to start from: legs, push and pull, with 30-minute versions and a cardio day. It changes that to fit you.
 
-After that, say **"update my plan"** whenever you've trained a few times.
+After that, whenever you've trained a few times, say:
+
+```text
+Read AGENTS.md in my GitHub repo, then update my plan.
+```
 
 The coach's rules get better over time. Before it updates your plan, your coach checks the [Spotter starter](https://github.com/isaiahaguilera/spotter-starter) for newer ones, tells you what changed and asks before bringing them in. Your plan and workouts are never part of that.
 
