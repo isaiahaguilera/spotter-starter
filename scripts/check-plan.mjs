@@ -149,8 +149,9 @@ function rulesProblem(text) {
 const problems = [];
 const add = (path, message, warning = false) => problems.push({ path, message, warning });
 
-// What the update touched must be the coach's.
+// What the update touched must be the coach's. The README is the owner's to change, and no phone reads it.
 for (const path of [...changed].sort()) {
+  if (path === "README.md") continue;
   const person = path.startsWith("people/") ? path.split("/")[1] : "";
   if (writer(path, person) !== "coach") add(path, "the coach doesn't write this file");
 }
