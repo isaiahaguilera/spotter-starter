@@ -141,6 +141,8 @@ ten minutes. Write nothing until the plan is agreed.
 - **Gym:** what kind of place it is, anything big it lacks, and the smallest plates it has. They don't need to list
   every machine. At home: exactly what they have.
 - **Likes and hates:** exercises they enjoy, ones they won't do, and how they feel about cardio.
+- **How they like to train.** Everyone: would a 30-minute version for short days help, and a cardio day to pick when they
+  feel like it? Already lifting: the same lifts every week, or the smaller ones taking turns so it stays fresh?
 - **Weights they know:** recent ones, with the reps and how hard it was. Never ask them to test a max.
 
 **A yes on health:** ask what their doctor has said about lifting. Chest pain, fainting, a heart condition, a recent
@@ -166,7 +168,9 @@ Say it in plain words and agree on it.
   and, in a first plan, what a restricted flag covers. An option already in the plan stays while a flag is restricted, as
   `swapOnly: true` with its note. Give each its own `load`, a weight as careful as the main one's, `perSide` where it differs,
   and a `note` when it needs one. Without `rotate` they only show on Swap, and the main exercise stays the same each week.
-- **Lifting now:** start from the sets and weights they do today, not from more.
+- **Lifting now:** start from the full plan, below, cut to the sets they do today and with the weights they know.
+  Someone who asks for a fuller plan and has kept lifting for a few months gets it too. Never for anyone new or just back,
+  whatever they ask: tell them it's what the first weeks build up to.
 - **The week.** Start from the days they'll keep, then their goal and experience. Two days: full body both days. Three:
   full body, or legs, push and pull. Four: upper and lower body, twice each. Every muscle gets work each week, and the
   parts they care about get the extra sets. Never more days than they'll keep.
@@ -174,7 +178,42 @@ Say it in plain words and agree on it.
 - **A weight nobody knows yet:** `needsWeight: true`, with a `note` on that exercise: "Start light. Add weight until the
   last reps feel like you could do about 3 more."
 
-Then write the files:
+### The full plan
+
+`scripts/full-plan-A.json`, `-B` and `-C` are a real lifter's week with the weights taken out: legs, push and pull, 60 to 85
+minutes each as they are. Main lifts are 4 sets and never take turns; the smaller ones are 2 or 3 sets, rotate, and give every muscle work
+each week. `-Q1` and `-Q2` are 30-minute versions, `-cardioday` the cardio to choose from. It's a base, not the answer.
+Copy the days that fit to `plan/A.json` and so on, then change them for this person and tell them what you changed and why:
+
+| They told you | Change |
+|---|---|
+| Something hurts, or a doctor's word | Take out what loads it everywhere: main exercises, options, quick days, the cardio day's choices and its add-on. This comes first |
+| An exercise they hate, or a machine their gym lacks | Another option leads the slot, and it leaves every list. Add what their gym has |
+| They do less today | Their number of sets, and fewer small lifts. Add sets at a block review, when they've earned them |
+| Two days | Two full-body days from the main lifts, with a row and the small lifts they care about |
+| Four days | Upper body and lower body, twice each: A's legs and C's glutes and hamstrings make the lower days |
+| An hour or less | For an hour, drop two small lifts a day, or one and the cardio finish. Less time, drop more. Never a main lift, and keep the warm-up |
+| A part they most want to work on | One more set there, or a second slot on another day. Take a set from somewhere else |
+| Mostly strength | Main lifts at 5 to 8 reps, only where their form is steady |
+| No cardio, or more of it | Take out the finish, or set `cardioTarget` and the finish to what they'll keep |
+| The same lifts every week | Remove `rotate`. The options stay on Swap |
+| No short version, no cardio day | Leave out `Q1` and `Q2`, or `cardioday`. They never go in the `queue` |
+
+- **Taking turns** (`rotate`): the main exercise and its `alts` take turns, one each time that day comes up, except any
+  with `swapOnly`. With `group`, the groups take turns first. Never on a main lift, and never the same exercise in two
+  slots of one day.
+- **Warm-up set** (`warm: 1`): the first main lift of a day, and hip hinges.
+- **Someone new, or just back, who wants short days or a cardio day** can have them, but not these as they are. Build the
+  short day from lifts already in their own days: 2 sets, 10 to 15 reps, `rir` "3+". Keep the cardio at `chat` and
+  `sentences`, and leave out the add-on.
+- Put in every weight they know. The rest keep `needsWeight`, and the app asks the first time each one comes up. At an
+  update you can start an option they haven't done at about 80% of what they lift on a similar one, only when both have the
+  same `load` and the same `perSide`. Otherwise leave `needsWeight` on: a barbell's 185 is not 185 in each hand.
+- **The cardio day's add-on** doesn't look up last time's weights: at each update, write in what they last used.
+
+### The files
+
+Write these:
 
 - **`profile.json`**: `id` (the folder's name), `name`, `kind` "own", `goals`, `schedule`, `plates`, `units` "lb",
   `reviews` "on-request", `follows` null, `flags` [], `decisions` [], and `born` ("yyyy-mm"), `experience`, `equipment`,

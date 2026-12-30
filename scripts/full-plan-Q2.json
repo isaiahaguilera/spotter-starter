@@ -1,0 +1,223 @@
+{
+  "focus": "30 minutes",
+  "format": 1,
+  "items": [
+    {
+      "alts": [
+        {
+          "exId": "cardio-elliptical",
+          "load": "cardio"
+        }
+      ],
+      "exId": "cardio-bike",
+      "load": "cardio",
+      "rest": 0,
+      "rir": "",
+      "role": "cardio",
+      "setPlan": [
+        {
+          "effort": "chat",
+          "min": 3,
+          "note": "Easy, just get warm"
+        }
+      ],
+      "sets": 1,
+      "slot": "Warm-up",
+      "unit": "min"
+    },
+    {
+      "alts": [
+        {
+          "exId": "split-squat",
+          "load": "bw",
+          "note": "Reps per leg. Start with your bodyweight and hold something for balance.",
+          "perSide": true,
+          "weight": 0
+        },
+        {
+          "exId": "sumo-squat",
+          "load": "db",
+          "needsWeight": true,
+          "note": "One dumbbell, wide stance.",
+          "weight": 0
+        },
+        {
+          "exId": "step-up",
+          "load": "bw",
+          "note": "Reps per leg. Step down slowly.",
+          "perSide": true,
+          "weight": 0
+        }
+      ],
+      "exId": "goblet-squat",
+      "load": "db",
+      "needsWeight": true,
+      "repHigh": 12,
+      "repLow": 10,
+      "rest": 75,
+      "rir": "1-2",
+      "role": "accessory",
+      "sets": 2,
+      "slot": "Legs",
+      "unit": "reps",
+      "warm": 1,
+      "weight": 0
+    },
+    {
+      "alts": [
+        {
+          "exId": "incline-db-press",
+          "load": "each",
+          "needsWeight": true,
+          "note": "Bench at about 30 degrees.",
+          "weight": 0
+        },
+        {
+          "exId": "db-squeeze-press",
+          "load": "each",
+          "needsWeight": true,
+          "note": "Press the dumbbells together the whole time.",
+          "weight": 0
+        },
+        {
+          "exId": "db-fly",
+          "load": "each",
+          "needsWeight": true,
+          "note": "Soft bend in your elbows.",
+          "weight": 0
+        }
+      ],
+      "exId": "db-bench",
+      "load": "each",
+      "needsWeight": true,
+      "repHigh": 12,
+      "repLow": 10,
+      "rest": 75,
+      "rir": "1-2",
+      "role": "accessory",
+      "sets": 2,
+      "slot": "Push",
+      "unit": "reps",
+      "weight": 0
+    },
+    {
+      "alts": [
+        {
+          "exId": "incline-db-row",
+          "load": "each",
+          "needsWeight": true,
+          "perSide": false,
+          "weight": 0
+        },
+        {
+          "exId": "db-rdl",
+          "load": "each",
+          "needsWeight": true,
+          "note": "Push your hips back and keep your back flat. Stop the set if your low back takes over.",
+          "perSide": false,
+          "weight": 0
+        }
+      ],
+      "exId": "db-row",
+      "load": "each",
+      "needsWeight": true,
+      "note": "Reps per arm. Free hand and knee on the bench.",
+      "perSide": true,
+      "repHigh": 12,
+      "repLow": 10,
+      "rest": 75,
+      "rir": "1-2",
+      "role": "accessory",
+      "sets": 2,
+      "slot": "Pull",
+      "unit": "reps",
+      "weight": 0
+    },
+    {
+      "alts": [
+        {
+          "exId": "side-plank",
+          "load": "bw",
+          "note": "Timed hold, each side. Add 5 seconds when it feels easy.",
+          "perSide": true,
+          "repHigh": 40,
+          "repLow": 20,
+          "unit": "sec",
+          "weight": 0
+        },
+        {
+          "exId": "bird-dog",
+          "load": "bw",
+          "note": "Reps per side. Back flat, hips level.",
+          "perSide": true,
+          "weight": 0
+        },
+        {
+          "exId": "forearm-plank",
+          "load": "bw",
+          "note": "Timed hold. Squeeze your glutes and keep breathing.",
+          "perSide": false,
+          "repHigh": 45,
+          "repLow": 20,
+          "unit": "sec",
+          "weight": 0
+        }
+      ],
+      "exId": "dead-bug",
+      "load": "bw",
+      "note": "Reps per side. Low back stays on the floor.",
+      "perSide": true,
+      "repHigh": 8,
+      "repLow": 8,
+      "rest": 45,
+      "rir": "",
+      "role": "core",
+      "sets": 2,
+      "slot": "Core",
+      "unit": "reps",
+      "weight": 0
+    },
+    {
+      "alts": [
+        {
+          "exId": "cardio-treadmill",
+          "load": "cardio",
+          "note": "Walk, with a little incline."
+        },
+        {
+          "exId": "cardio-airbike",
+          "load": "cardio"
+        },
+        {
+          "exId": "cardio-bike",
+          "load": "cardio"
+        }
+      ],
+      "exId": "cardio-elliptical",
+      "load": "cardio",
+      "rest": 0,
+      "rir": "",
+      "role": "cardio",
+      "setPlan": [
+        {
+          "effort": "sentences",
+          "min": 4,
+          "note": "Steady"
+        },
+        {
+          "effort": "words",
+          "min": 4,
+          "note": "Push it until you can only get a few words out"
+        }
+      ],
+      "sets": 2,
+      "slot": "Cardio",
+      "unit": "min"
+    }
+  ],
+  "key": "Q2",
+  "kind": "quick",
+  "note": "For when the gym is packed: a bench and a few dumbbells.",
+  "order": 11,
+  "title": "Quick: dumbbells only"
+}

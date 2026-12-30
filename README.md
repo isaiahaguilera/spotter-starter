@@ -80,6 +80,8 @@ that hurts. Show me a plan and wait for my OK. Then write it, run the plan check
 tell me which day I'll see next in Spotter.
 ```
 
+Already lifting? Your coach has a fuller week to start from: legs, push and pull, with 30-minute versions and a cardio day. It changes that to fit you.
+
 After that, say **"update my plan"** whenever you've trained a few times.
 
 The coach's rules get better over time. Before it updates your plan, your coach checks the [Spotter starter](https://github.com/isaiahaguilera/spotter-starter) for newer ones, tells you what changed and asks before bringing them in. Your plan and workouts are never part of that.
@@ -104,6 +106,7 @@ If this is your own copy, this page came with it. Change it or delete it as you 
 | `people/me/` | Your plan, and every workout once you connect | Your coach writes the plan, Spotter the rest |
 | `exercises/` | 118 exercises, with setup tips and demo links | Your coach |
 | `scripts/check-plan.mjs` | Checks a plan before your phone uses it | Comes with the starter |
+| `scripts/full-plan-*.json` | A full week for someone who already lifts, for your coach to start from | Comes with the starter |
 | `scripts/whats-new.md` | What changed in the coach's rules, newest first | Comes with the starter |
 
 <details>
