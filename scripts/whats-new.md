@@ -3,6 +3,15 @@
 Changes to the coach's rules, the plan check and the exercises since you copied this repo. Newest first. Your coach brings
 them in with `node scripts/get-updates.mjs`, after asking you.
 
+## 2026-12-30: A stricter plan check
+
+The plan check now catches more slips before they reach your phone: reps or rest below zero, weights in kilograms, a short
+day or cardio day in the main rotation, a cardio choice with nothing in it, a weight marked unknown that has a number, a birth
+month it can't read, and a plan for someone under 18 that could go up more than one step at a time.
+
+**In the plan:** run `node scripts/check-plan.mjs .` and fix what it reports. For someone under 18, `rules.json` needs
+`"bigJump": {"maxSteps": 1}`.
+
 ## 2026-12-30: Doctors, injuries and early workouts
 
 Your coach may suggest seeing a doctor, once, and then helps you anyway. It won't hold your plan back over it. It also reads

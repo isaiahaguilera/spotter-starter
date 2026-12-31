@@ -48,6 +48,12 @@ const present = (v) => v !== undefined && v !== null;
 /** 12.50 -> "12.5", 100 -> "100": one decimal, JS rounding (the app's trimNum). */
 const trimNum = (n) => String(Math.round(n * 10) / 10);
 
+/** Months since year 0, from a date that starts "yyyy-mm"; null when it doesn't. */
+const monthNumber = (v) => {
+  const m = isStr(v) ? /^(\d{4})-(0[1-9]|1[0-2])/.exec(v) : null;
+  return m ? Number(m[1]) * 12 + Number(m[2]) : null;
+};
+
 /** Who writes a path (the app's writer(of:person:)): "app", "coach", "phone", or null. */
 function writer(path, person) {
   const parts = path.split("/");
@@ -188,6 +194,12 @@ for (const person of people) {
   // A folder copied from someone else's, with their profile still in it.
   const givenId = json[`${pd}/profile.json`]?.id;
   if (present(givenId) && givenId !== person) add(`${pd}/profile.json`, "id must match the folder");
+  // An age the check can't read would skip the under-18 rule below.
+  const bornField = json[`${pd}/profile.json`]?.born, born = monthNumber(bornField);
+  if (present(bornField) && born === null) add(`${pd}/profile.json`, "born must be a year and month, like 1990-05");
+  // Every weight is read as pounds, so another unit would load the wrong plates.
+  const units = json[`${pd}/profile.json`]?.units;
+  if (present(units) && units !== "lb") add(`${pd}/profile.json`, "units must be lb: Spotter counts in pounds, so convert the weights");
   const givenPlates = json[`${pd}/profile.json`]?.plates;
   let plates = [45, 35, 25, 10];
   if (present(givenPlates)) {
@@ -221,6 +233,7 @@ for (const person of people) {
       const n = isNum(value("sets")) ? value("sets") : 0;
       if (n < 1 || n > 10 || n !== Math.round(n)) add(path, `${where} sets must be 1 to 10`);
     }
+    if (has("rest") && !(isNum(o.rest) && o.rest >= 0)) add(path, `${where} rest must be 0 seconds or more`);
     if ((full || has("rir")) && present(value("rir")) && !(isStr(value("rir")) && RIRS.includes(value("rir")))) {
       add(path, `${where} rir must be 1-2, 3+ or empty`);
     }
@@ -234,8 +247,15 @@ for (const person of people) {
     }
     if (full || has("repLow") || has("repHigh")) {
       const lo = value("repLow"), hi = value("repHigh");
-      if (isNum(lo) && isNum(hi)) { if (lo > hi) add(path, `${where} repLow is above repHigh`); }
-      else add(path, `${where} needs repLow and repHigh`);
+      if (isNum(lo) && isNum(hi)) {
+        if (lo > hi) add(path, `${where} repLow is above repHigh`);
+        if (lo < 1) add(path, `${where} repLow must be 1 or more`);
+      } else add(path, `${where} needs repLow and repHigh`);
+    }
+    if (has("reps") && !(isNum(o.reps) && o.reps >= 1)) add(path, `${where} reps must be 1 or more`);
+    // The app asks for this weight, so a number here says two things at once. An empty bar is a barbell lift's 0.
+    if (o.needsWeight === true && isNum(o.weight) && o.weight > 0 && o.weight !== barWeight(exId, load)) {
+      add(path, `${where} has needsWeight, so its weight must be 0, or 45 for a barbell lift`);
     }
     // Another option's own numbers: without them it would start at 0 lb.
     if (!full && !(has("weight") && has("load"))) add(path, `${where} needs a weight and a load`);
@@ -294,6 +314,7 @@ for (const person of people) {
         const ok = isObj(o) && isStr(o.id) && o.id !== "" && isStr(o.label) && o.label !== "" && isStr(o.exId) && o.exId !== "" && Array.isArray(o.sets);
         if (!ok) { add(path, `options[${i}] needs id, label, exId and sets`); return; }
         if (!exerciseIds.has(o.exId)) add(path, `options[${i}] uses ${o.exId}, which isn't in exercises/`);
+        if (!o.sets.length) add(path, `options[${i}] needs at least one interval`);
         o.sets.forEach((s, k) => {
           const min = isObj(s) && isNum(s.min) ? s.min : 0, effort = isObj(s) && isStr(s.effort) ? s.effort : "";
           if (min <= 0 || effort === "") add(path, `options[${i}].sets[${k}] needs min above 0 and an effort`);
@@ -320,6 +341,10 @@ for (const person of people) {
     }
     for (const k of days) {
       if (!planKeys.has(k)) add(`${pd}/meta/state.json`, `queue lists ${k}, which has no plan`);
+    }
+    // Quick days and the cardio day are picked when he feels like one; in the rotation they'd take a lifting day's turn.
+    for (const k of [...new Set(days)].sort()) {
+      if (k === "cardioday" || json[`${pd}/plan/${k}.json`]?.kind === "quick") add(`${pd}/meta/state.json`, `queue lists ${k}, which isn't a lifting day`);
     }
     // The app would skip a goal it can't read and quietly use 3 days or 150 minutes.
     const realDate = (v) => isStr(v) && /^\d{4}-\d{2}-\d{2}$/.test(v) && new Date(Date.UTC(...v.split("-").map((n, i) => n - (i === 1)))).toISOString().slice(0, 10) === v;
@@ -366,6 +391,10 @@ for (const person of people) {
   if (rulesFile) {
     const p = rulesProblem(rulesFile.toString("utf8"));
     if (p) add(`${pd}/rules.json`, p);
+  }
+  // Under 18: one step up at a time. `born` is yyyy-mm, so the month they turn 18 still counts as under.
+  if (born !== null && monthNumber(new Date().toISOString()) - born <= 18 * 12 && json[`${pd}/rules.json`]?.bigJump?.maxSteps !== 1) {
+    add(`${pd}/rules.json`, "someone under 18 needs bigJump maxSteps 1");
   }
 
   const fl = json[`${pd}/flags.json`];
