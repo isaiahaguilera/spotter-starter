@@ -179,6 +179,23 @@ for (const [path, v] of Object.entries(json)) {
   if (present(v.id) && v.id !== path.slice("exercises/".length, -5)) add(path, "id must match the file name");
 }
 
+// `replaces`: the old ids an exercise stands for. The app skips one it can't follow without a word, so the history just
+// wouldn't come along.
+const replacedBy = {};
+for (const path of Object.keys(json).sort()) {
+  const old = json[path]?.replaces, id = path.slice("exercises/".length, -5);
+  if (!path.startsWith("exercises/") || writer(path, "") !== "coach" || !isObj(json[path]) || !present(old)) continue;
+  if (!(Array.isArray(old) && old.every((x) => isStr(x) && x !== ""))) { add(path, "replaces must be a list of exercise ids"); continue; }
+  for (const o of new Set(old)) if (o === id) add(path, "can't replace itself"); else (replacedBy[o] ??= []).push(id);
+}
+for (const [old, by] of Object.entries(replacedBy)) {
+  if (by.length > 1) for (const id of by) add(`exercises/${id}.json`, `replaces ${old}, and so does ${by.filter((x) => x !== id).join(", ")}`);
+  const seen = [];
+  let at = old;
+  while (replacedBy[at]?.length === 1 && !seen.includes(at)) { seen.push(at); at = replacedBy[at][0]; }
+  if (seen.length && at === old) add(`exercises/${old}.json`, "is in a loop of exercises that replace each other");
+}
+
 for (const person of people) {
   const pd = `people/${person}`;
   // A coach file that parses but isn't an object, or that the plan needs and is gone, never replaces a good copy.
@@ -352,6 +369,8 @@ for (const person of people) {
     if (present(st.liftGoal) && !(Array.isArray(st.liftGoal) && st.liftGoal.every(goal))) {
       add(`${pd}/meta/state.json`, "liftGoal must be a list of {from: a real date (yyyy-mm-dd), days: 1 to 7}");
     }
+    // The week of the block is counted from it, so a slip shows the wrong week.
+    if (present(st.blockStart) && !realDate(st.blockStart)) add(`${pd}/meta/state.json`, "blockStart must be a real date (yyyy-mm-dd)");
     if (present(st.cardioTarget) && !(isNum(st.cardioTarget) && st.cardioTarget >= 0)) {
       add(`${pd}/meta/state.json`, "cardioTarget must be minutes a week, 0 or more");
     }

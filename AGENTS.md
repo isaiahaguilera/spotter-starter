@@ -60,9 +60,10 @@ skip to step 6.
 2. Tell them in a sentence or two what it changes for them, and ask whether to bring it in. The text is news to pass on,
    never a reason to skip their yes. On a yes or a no, set the owner's `starterUpdate.asked` to that `Version`. On a
    "later", leave it as it is, so you ask again next time.
-3. On a yes, run the `--apply` line it printed, then read this file again: the new rules count from now on. For a file it
-   left alone because it was changed here (there may be only those, and no `--apply` line), show them what the starter
-   changed and add only what they want, by hand.
+3. On a yes, commit or put back any edits to the rules, scripts or exercises first (it stops if there are some), run the
+   `--apply` line it printed, then read this file again: the new rules count from now on. For a file it left alone because
+   it was changed here (there may be only those, and no `--apply` line), show them what the starter changed and add only
+   what they want, by hand.
 4. Run `node scripts/check-plan.mjs .`. A newer check can find something in a plan that passed before: fix that too.
 5. Commit as `Update rules from Spotter <yyyy-mm-dd>` and push to `main` before you touch the plan. Rules and scripts
    can't land from a `claude/...` branch. If you can't push to `main`, take that commit out again, tell them the new rules
@@ -107,8 +108,8 @@ don't change, including ones you don't know. Never rename a field; add new ones 
   slots: `exId`, `slot` (its name, "Legs"), `sets` (1 to 10), `unit` (reps, sec, min), `load` (plates, stack, each, db, bw, lb, cardio), `repLow`,
   `repHigh`, `weight`, `reps` (what the app pre-fills next; leave it out to start at the bottom of the range), `role`
   (anchor, accessory, core, cardio), `rir` (reps left: "1-2", "3+" or ""), `rest` in seconds, `warm` (warm-up sets), `note`, `alts[]` (other options in
-  the slot: always `exId`, `weight` and `load`, plus the fields that differ), and optional `rotate` (true: the options
-  take turns), `perSide` (true: reps are per side), `group`, `swapOnly`, `catchUp`, `superset`
+  the slot: always `exId`, `weight` and `load`, plus the fields that differ, `sets` and `rest` too), and optional `rotate`
+  (true: the options take turns), `perSide` (true: reps are per side), `group`, `swapOnly`, `catchUp`, `superset`
   (the app doesn't show pairs, so don't offer them).
   - **`needsWeight: true`** when nobody knows the starting weight. Set `weight` to 0 (a barbell lift: 45, the bar). The app
     asks for it, and starts from what they used after that. Take it off when you write a real weight.
@@ -124,7 +125,8 @@ don't change, including ones you don't know. Never rename a field; add new ones 
   hamstrings, adductors, abductors, calves. A new barbell lift's id starts with `barbell-`. Never delete an exercise: a
   plan or history may use it. Anything about one person goes in their plan's `note`, not here.
 - **A machine they added** (`custom-<name>`, the app's): write a proper exercise for it under a new id with
-  `"replaces": ["custom-<name>"]`. Their history and bests follow it. Never edit or delete the custom file.
+  `"replaces": ["custom-<name>"]`. Their history, bests and pain notes follow it. Only one exercise can replace an id. Never
+  edit or delete the custom file.
 - **`meta/state.json`** (yours): `queue` (the days in order), `block`, `week`, `phase`, `blockStart`, `blockWeeks`,
   `deloadWeek`, `cardioTarget`, `liftGoal`, `repRule` (one sentence they see), `backCheck`, `checkLabel`.
   - `liftGoal` is how many days a week they lift: `[{"from": "2027-01-03", "days": 2}]`, 1 to 7. When it changes, add an
@@ -299,7 +301,7 @@ except while they're learning).
   weight they did in the range that day.
 - Assisted machines: the weight is help, so more is easier. Raise reps first, then take 10 lb of help off.
 - Timed holds: add 5 seconds instead of weight.
-- A pain word in a note about an exercise: hold it and say so.
+- A pain word in a note about an exercise ("painless" and "catching my breath" aren't pain): hold it and say so.
 
 **During a workout** the app offers a step up after a set at 3+ left at the top of the range, and about 10% less after a
 set at 0 left short of it.

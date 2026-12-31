@@ -3,6 +3,18 @@
 Changes to the coach's rules, the plan check and the exercises since you copied this repo. Newest first. Your coach brings
 them in with `node scripts/get-updates.mjs`, after asking you.
 
+## 2026-12-30: Machines you added, and safer updates
+
+When your coach writes a proper version of a machine you added, the plan check now makes sure your history can follow it. It
+also refuses a block that starts on a date that doesn't exist. "Painless" and "catching my breath" in a note no longer count
+as pain. Bringing in updates stops, and says so, if there are edits here that were never committed.
+
+An option in a slot can have its own `sets`, `rest`, `rir`, `role` and `warm`. Older versions of the app use the slot's
+instead.
+
+**In the plan:** run `node scripts/check-plan.mjs .` and fix any `replaces` it reports. If an option's `sets` or `rest` differs
+from its slot's, make sure that's what you mean: the app follows it now.
+
 ## 2026-12-30: A stricter plan check
 
 The plan check now catches more slips before they reach your phone: reps or rest below zero, weights in kilograms, a short

@@ -78,7 +78,12 @@ const entries = (t) => t.split(/^(?=## )/m).slice(1);
 const known = new Set(existsSync(NEWS) ? entries(readFileSync(NEWS, "utf8")).map((e) => e.split("\n")[0].trim()) : []);
 const fresh = entries(git(["show", `${version}:${NEWS}`])).filter((e) => !known.has(e.split("\n")[0].trim()));
 
-if (apply && take.length) git(["checkout", version, "--", ...take]);
+if (apply && take.length) {
+  // Bringing files in replaces what git has waiting to be committed too, so an edit there would be gone.
+  const unsaved = git(["status", "--porcelain", "--untracked-files=no", "--", "AGENTS.md", "scripts", "exercises"]).trimEnd();
+  if (unsaved) stop(`Some rules, scripts or exercises here have edits that aren't committed yet:\n${unsaved}\nCommit them or put them back, then run this again. Nothing was changed.`);
+  git(["checkout", version, "--", ...take]);
+}
 console.log(fresh.length ? fresh.map((e) => e.trim()).join("\n\n") : "Small corrections, nothing new to explain.");
 if (take.length) console.log(`\n${apply ? "Brought in" : "Would bring in"}:\n${take.map((p) => `  ${p}`).join("\n")}`);
 if (kept.length) {
