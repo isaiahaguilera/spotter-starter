@@ -59,6 +59,9 @@ There's no Spotter account and no Spotter server. Your phone talks to your GitHu
 
 ## Set up in four steps
 
+> [!IMPORTANT]
+> Nobody is watching while you train, so stop if something feels wrong. For chest pain, fainting or trouble breathing, call emergency services (911 in the US). If you have a heart condition, a recent surgery, or pain that is sharp or getting worse, it's a good idea to see a doctor before you start.
+
 In Spotter, tap **Set up my own** on Today. It walks you through these:
 
 1. **[Make your repo.](https://github.com/new?template_owner=isaiahaguilera&template_name=spotter-starter&name=spotter-data&visibility=private)** Sign in to GitHub or make a free account. Leave it set to **Private**, then tap **Create repository**.
@@ -90,8 +93,8 @@ Read AGENTS.md in my GitHub repo, then update my plan.
 
 The coach's rules get better over time. Before it updates your plan, your coach checks the [Spotter starter](https://github.com/isaiahaguilera/spotter-starter) for newer ones, tells you what changed and asks before bringing them in. Your plan and workouts are never part of that.
 
-> [!IMPORTANT]
-> An AI coach is not a doctor. If you have a heart condition, a recent surgery, chest pain, or pain that is sharp or getting worse, talk to a doctor before you train.
+> [!NOTE]
+> An AI coach is not a doctor. It may suggest you see one, and it will still help you train around what hurts.
 
 ## Your data is yours
 

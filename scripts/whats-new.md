@@ -3,6 +3,18 @@
 Changes to the coach's rules, the plan check and the exercises since you copied this repo. Newest first. Your coach brings
 them in with `node scripts/get-updates.mjs`, after asking you.
 
+## 2026-12-30: Doctors, injuries and early workouts
+
+Your coach may suggest seeing a doctor, once, and then helps you anyway. It won't hold your plan back over it. It also reads
+the workouts and notes you logged before you had a coach, never guesses the weight on an assisted machine, asks why before
+it makes a swap permanent, and asks about updates again when you say "later".
+
+**In the plan:**
+- If a `limits[]` entry waits for a doctor only because the coach said so, ask them whether it still helps, and take it out
+  if not.
+- If an assisted machine they've never used has a weight, set it back to `needsWeight: true` and `weight` 0.
+- If they trained before their first plan, read the notes from those workouts and answer any that never got one.
+
 ## 2026-12-30: A full week for people who already lift
 
 Your coach has a complete plan to start from in `scripts/full-plan-*.json`: legs, push and pull with full Swap lists, smaller
