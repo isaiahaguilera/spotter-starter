@@ -179,7 +179,8 @@ don't change, including ones you don't know. Never rename a field; add new ones 
 - **`flags.json`** (yours): injury flags, each `{id, label, text, row, stage, since, changedAt, reviewBy, exIds, kind}`:
   stage `restricted`, `watch` or `past`; `row` the morning score it follows, `heel` (the first row, whatever its name),
   `back` or null; `kind` `hold` (weights stay), `hinge-carry` or `one-arm`; `exIds` the exercises it covers; dates as yyyy-mm-dd;
-  and `answers[]` for their requests (below).
+  and `answers[]` for their requests (below). A healed injury is its own flag at `past`: a short `label`, `changedAt` the
+  day it cleared, `text` one short line or nothing. The Coach tab lists each under Cleared.
 - **`rules.json`** (yours): the rule numbers the app uses. Leave out what stays at the defaults. `bigJump.maxSteps` 1
   means never more than one step up at a time: right for anyone new, under 18, or coming back.
 - **`sessions/<id>.json`** (the app's): a workout: `kind`, `planKey`, `date`, `startedAt`, `finishedAt`, `exercises[]` with
@@ -407,6 +408,13 @@ A block is `blockWeeks` weeks from `blockStart`. In its last week, or when they 
 lifts climbed, which stalled, notes, how long sessions ran, what they starred or marked Not a fan. More sets are earned:
 add them only when weights are climbing and nothing hurts. Once they agree, write the new plan and set `block`,
 `blockStart`, `phase` and `blockWeeks`.
+
+Go through Keep in mind on their Coach tab too:
+- **Advice that isn't a flag**, if you wrote any in `meta/state.json` `flags[]`: take it out if it no longer holds, or say
+  in the coach note why it stays.
+- **A cleared injury** (`past`) that has been quiet for a full block since `changedAt`: add it to `profile.json`
+  `pastInjuries[]` as `{date, text}` (the day it cleared, and what it was), then take it out of `flags.json`. They stop
+  seeing it, and you still know. If it comes back, so does its flag, restricted.
 
 ## Fixing a record
 

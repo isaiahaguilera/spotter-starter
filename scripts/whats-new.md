@@ -3,6 +3,15 @@
 Changes to the coach's rules, the plan check and the exercises since you copied this repo. Newest first. Your coach brings
 them in with `node scripts/get-updates.mjs`, after asking you.
 
+## 2027-01-01: Keep in mind stays up to date
+
+Injuries that healed are now kept one by one, each with the day it cleared, instead of together in a sentence. At the end
+of each block your coach goes through Keep in mind with you: old advice comes off or your coach says why it stays, and an
+injury that has been quiet for a whole block leaves the Coach tab. Your coach still remembers it.
+
+**In the plan:** if `meta/state.json` `flags[]` has a sentence that lists healed injuries, make each one its own flag in
+`flags.json` at stage `past`, with `changedAt` the day it cleared, then take the sentence out. Keep everything else there.
+
 ## 2026-12-31: Fixes and plans, one at a time
 
 Ask for a corrected workout and a new plan together, and your coach now sends the fix first, then the plan, so the check
