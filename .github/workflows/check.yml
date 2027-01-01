@@ -1,7 +1,5 @@
-# Checks the coach's files on every push that changes them. A failure emails the repo's owner (GitHub notifies the repo owner).
-# The phone's uploads (workouts, checks, notes) don't touch these paths, so they don't run it. Files the coach's
-# commits changed must be coach files (--changed); the phone's commits ("log: ...") and by-hand record fixes
-# ("Fix ...") are left out of that list.
+# Validate the pushed tree. The local pre-push check and backup workflow separately
+# restrict each plan update to coach records. A failure emails the repo's owner.
 name: Check the plan
 on:
   push:
@@ -15,25 +13,29 @@ on:
       - "people/*/meta/review.json"
       - "people/*/changes/**"
       - "exercises/**"
+      - "!exercises/custom-*"
       - "scripts/**"
       - "AGENTS.md"
       - ".github/workflows/*.yml"
+permissions:
+  contents: read
 jobs:
   check:
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803 # v6
         with:
           fetch-depth: 0
+          persist-credentials: false
       - name: Check the plan
         env:
           BEFORE: ${{ github.event.before }}
         run: |
           args=()
           if git cat-file -e "$BEFORE^{commit}" 2>/dev/null; then
-            while IFS=$'\t' read -r sha subject; do
-              case "$subject" in "log:"*|"Fix "*) continue ;; esac
-              while IFS= read -r f; do [ -n "$f" ] && args+=(--changed "$f"); done < <(git diff-tree --no-commit-id --name-only -r "$sha")
-            done < <(git log --no-merges --format=$'%H\t%s' "$BEFORE..$GITHUB_SHA")
+            git diff --name-only --no-renames -z "$BEFORE" "$GITHUB_SHA" > "$RUNNER_TEMP/paths"
+            while IFS= read -r -d '' f; do
+              args+=(--changed "$f")
+            done < "$RUNNER_TEMP/paths"
           fi
           node scripts/check-plan.mjs . "${args[@]}"

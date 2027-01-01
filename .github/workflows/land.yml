@@ -1,11 +1,9 @@
-# Lands a coach update when a cloud session couldn't push to main and pushed its own claude/... branch instead
-# (the backup route; AGENTS.md step 7). It uses main's checker, never the branch's; refuses a branch that changes
-# anything but coach records (scripts, workflows, AGENTS.md and FORMAT land only by a direct push to main); checks the merged result
-# before pushing it; then deletes the branch. A failure leaves the branch for a look and emails the repo's owner.
+# Only push a finished plan here. Older coaches use the legacy prefix.
+# Check the merged result with main's scripts before publishing.
 name: Land the coach's update
 on:
   push:
-    branches: ["claude/**"]
+    branches: ["coach/**", "claude/**"]
 permissions:
   contents: write
 concurrency:
@@ -15,7 +13,7 @@ jobs:
   land:
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803 # v6
         with:
           fetch-depth: 0
       - name: Land it
@@ -25,20 +23,16 @@ jobs:
           branch="${GITHUB_REF_NAME}"
           for i in 1 2 3 4 5; do
             git fetch origin main
-            git show origin/main:scripts/check-plan.mjs > "$RUNNER_TEMP/check-plan.mjs"
-            base=$(git merge-base origin/main "$GITHUB_SHA")
-            args=()
-            while IFS= read -r f; do
-              [ -z "$f" ] && continue
-              case "$f" in scripts/*|.github/*|AGENTS.md|FORMAT) echo "$f: lands only by a push to main" >&2; exit 1 ;; esac
-              args+=(--changed "$f")
-            # --no-renames: a moved file is listed under its old name too.
-            done < <(git diff --name-only --no-renames "$base" "$GITHUB_SHA")
+            git show origin/main:scripts/check-update.mjs > "$RUNNER_TEMP/check-update.mjs"
             git checkout -q -B main origin/main
             git merge --no-edit -m "Land $branch" "$GITHUB_SHA"
-            # The merged result, with main's checker.
-            node "$RUNNER_TEMP/check-plan.mjs" . "${args[@]}"
-            if git push origin main; then git push origin --delete "$branch" || true; exit 0; fi
+            # Refuse script or workflow changes before using the merged tree's checker.
+            git diff --quiet origin/main HEAD -- scripts .github AGENTS.md FORMAT
+            node "$RUNNER_TEMP/check-update.mjs"
+            if git push origin main; then
+              git push --force-with-lease="refs/heads/$branch:$GITHUB_SHA" origin --delete "$branch" || true
+              exit 0
+            fi
             sleep 5
           done
           echo "main kept moving; push the branch again to retry" >&2

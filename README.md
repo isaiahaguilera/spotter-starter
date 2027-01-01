@@ -73,7 +73,7 @@ Already logged a few workouts? Spotter asks whether to bring them along.
 
 ## Get a coach
 
-The starter plan works on its own. When you want one made for you, use any AI agent that can read and change a GitHub repo, such as [Claude Code](https://claude.com/claude-code). A plain chat window can't do it.
+The starter plan works on its own. When you want one made for you, use any AI agent that can read and change a GitHub repo, with Git and Node.js available. A plain chat window can't do it.
 
 The **Coach** tab in Spotter has this message ready to copy, with your repo's name filled in:
 
@@ -92,6 +92,9 @@ Read AGENTS.md in my GitHub repo, then update my plan.
 ```
 
 The coach's rules get better over time. Before it updates your plan, your coach checks the [Spotter starter](https://github.com/isaiahaguilera/spotter-starter) for newer ones, tells you what changed and asks before bringing them in. Your plan and workouts are never part of that.
+The coach checks the files before running any new code. Updating the two optional GitHub workflows needs a separate yes.
+If your coach cannot change workflows, you can review and copy the two files yourself from the exact version it shows.
+If your copy predates `scripts/get-updates.mjs`, see [upgrading an early copy](https://github.com/isaiahaguilera/spotter-starter/blob/main/README.md#upgrading-an-early-copy).
 
 > [!NOTE]
 > An AI coach is not a doctor. It may suggest you see one, and it will still help you train around what hurts.
@@ -112,6 +115,7 @@ If this is your own copy, this page came with it. Change it or delete it as you 
 | `AGENTS.md` | How your coach works. Your agent reads this first | You and your coach |
 | `people/me/` | Your plan, and every workout once you connect | Your coach writes the plan, Spotter the rest |
 | `exercises/` | 118 exercises, with setup tips and demo links | Your coach |
+| `scripts/check-update.mjs` | Checks the outgoing files for one person before delivery | Comes with the starter |
 | `scripts/check-plan.mjs` | Checks a plan before your phone uses it | Comes with the starter |
 | `scripts/full-plan-*.json` | A full week for someone who already lifts, for your coach to start from | Comes with the starter |
 | `scripts/whats-new.md` | What changed in the coach's rules, newest first | Comes with the starter |
@@ -125,3 +129,12 @@ If this is your own copy, this page came with it. Change it or delete it as you 
 - To check a plan yourself: `node scripts/check-plan.mjs .`
 
 </details>
+
+## Upgrading an early copy
+
+Keep your private repo. From a clean checkout, have the owner fetch the public starter's main branch and record
+its exact commit. Review `scripts/get-updates.mjs` at that commit. With approval, add only that script
+if absent and commit it. Let the updater bring in the news file so it can recognize this as an early copy. Run `node scripts/get-updates.mjs` and inspect the offered diff.
+Merge customizations by hand, including any exercises removed locally. After approval, apply that exact version,
+review the staged files, run the checker and push the shared files. Follow the workflow preview step in `AGENTS.md`.
+Never replace the whole repo or copy a starter plan over yours.

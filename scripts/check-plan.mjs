@@ -4,7 +4,7 @@
 // Prints one line per problem ("path: message", or "warning path: message"), sorted by path, and exits 1 when any
 // line isn't a warning. --changed names what an update touched; each must be a file the coach writes.
 // No dependencies. Its messages are a contract with the app: the shared fixtures in the code repo hold both to them.
-import { readFileSync, readdirSync, statSync, existsSync } from "node:fs";
+import { readFileSync, readdirSync, lstatSync, existsSync } from "node:fs";
 import { join, relative, sep } from "node:path";
 
 const args = process.argv.slice(2);
@@ -26,7 +26,9 @@ const files = {};
   for (const name of readdirSync(dir)) {
     if (name === ".git") continue;
     const full = join(dir, name);
-    if (statSync(full).isDirectory()) walk(full);
+    const item = lstatSync(full);
+    if (item.isDirectory()) walk(full);
+    else if (!item.isFile()) { console.error("Expected a plain file: " + relative(root, full)); process.exit(1); }
     else files[relative(root, full).split(sep).join("/")] = readFileSync(full);
   }
 })(root);

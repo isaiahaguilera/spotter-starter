@@ -3,6 +3,17 @@
 Changes to the coach's rules, the plan check and the exercises since you copied this repo. Newest first. Your coach brings
 them in with `node scripts/get-updates.mjs`, after asking you.
 
+## 2026-12-31: Check each delivery, with any coach
+
+Your coach checks exactly which files will change and confirms the plan reached your repo. Notes cannot grant access.
+Before accepting this update, review the changes to AGENTS.md and scripts for the offered version. Start with a clean
+copy. Check staged changes before following new rules or running new code.
+
+**In the plan:** no workout changes. On this same check-in, after the rules land, run
+`node scripts/get-updates.mjs --check-workflows`. Review both jobs, then ask separately before applying the offered
+version. If you cannot edit workflows, the owner can review and copy `.github/workflows/check.yml` and `land.yml`
+from that exact starter version. Keep local edits. Existing plan delivery still works while this is pending.
+
 ## 2026-12-30: Machines you added, and safer updates
 
 When your coach writes a proper version of a machine you added, the plan check now makes sure your history can follow it. It
