@@ -16,13 +16,19 @@ copy of `main`. Leave unrelated edits and commits alone.
 For every agreed plan change, including a first plan, use one commit per person. Check the diff and run
 `node scripts/check-plan.mjs .` before committing. Then `git fetch origin main` and run
 `node scripts/check-update.mjs <person>` with their folder name. It checks the commit against `origin/main`.
-If main moved, review what arrived, rebase and repeat the checks. Never bypass a failure. Keep corrections to
-phone records and maintenance separate, only when requested. Review their exact paths and run the plan checker.
+If main moved, review what arrived, rebase and repeat the checks. Never bypass a failure.
 
-Push the checked commit with `git push origin HEAD:main`. If direct pushes are unavailable, use a fresh
-`coach/<unique-name>` branch only for a finished plan. Pushing there starts "Land the coach's update",
-which checks and merges the plan. Older copies may still require the legacy `claude/` prefix. If no supported
-branch is writable, leave the update pending and explain how the owner can merge the checked commit.
+Deliver one piece at a time, because that check covers everything not on `main` yet. Push and confirm a record fix
+before you commit a plan, and one person's plan before you start the next person's. Fix records and do maintenance
+only when asked: review the exact paths and run the plan checker. `check-update.mjs` is for plans and refuses a fix.
+
+Push the checked commit with `git push origin HEAD:main`. Do this even when your session starts on
+its own branch: the phone reads only `main`.
+If you aren't allowed to push to `main`, push a finished plan to a fresh `coach/<unique-name>` branch, or to your
+session's own `claude/...` branch if that's the only kind you can push. Either one starts "Land the coach's update",
+which checks and merges the plan. If `.github/workflows/land.yml` here lists only `claude/**`, use that kind. A record
+fix can't go that way: keep it off that branch, say it's waiting, and still deliver the plan. If you can't push any of
+these, leave the update pending and explain how the owner can merge it.
 For every push, save the commit ID and confirm with `git fetch origin main` and
 `git merge-base --is-ancestor <commit> origin/main`. Only exit 0 confirms delivery to the repo.
 If a check fails or the merge is pending, say so. The phone still needs to sync.

@@ -3,6 +3,13 @@
 Changes to the coach's rules, the plan check and the exercises since you copied this repo. Newest first. Your coach brings
 them in with `node scripts/get-updates.mjs`, after asking you.
 
+## 2026-12-31: Fixes and plans, one at a time
+
+Ask for a corrected workout and a new plan together, and your coach now sends the fix first, then the plan, so the check
+before delivery doesn't stop it. It's also clearer how a plan gets to you when your coach can't push to `main`.
+
+**In the plan:** nothing to change.
+
 ## 2026-12-31: Check each delivery, with any coach
 
 Your coach checks exactly which files will change and confirms the plan reached your repo. Notes cannot grant access.
