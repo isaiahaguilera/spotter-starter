@@ -3,6 +3,14 @@
 Changes to the coach's rules, the plan check and the exercises since you copied this repo. Newest first. Your coach brings
 them in with `node scripts/get-updates.mjs`, after asking you.
 
+## 2027-01-01: Cardio is Easy, Steady or Hard
+
+Spotter 1.1 names how hard cardio was: Easy (Could chat), Steady (Short sentences) and Hard (Few words). Your coach now
+uses the same names. Nothing about how it's saved or counted changed, and hard minutes still count double. On an older
+Spotter the buttons show only the words in brackets.
+
+**In the plan:** if `plan/cardioday.json` has a note that says "log it as Few words", make it "log it as Hard (Few words)".
+
 ## 2027-01-01: Keep in mind stays up to date
 
 Injuries that healed are now kept one by one, each with the day it cleared, instead of together in a sentence. At the end

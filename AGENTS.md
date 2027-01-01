@@ -148,7 +148,8 @@ don't change, including ones you don't know. Never rename a field; add new ones 
   - **`needsWeight: true`** when nobody knows the starting weight. Set `weight` to 0 (a barbell lift: 45, the bar). The app
     asks for it, and starts from what they used after that. Take it off when you write a real weight.
   - Cardio items: `unit` "min", `load` "cardio", `setPlan[]` of `{min, effort, note}` (effort `chat`, `sentences` or
-    `words`), no weight or rep range.
+    `words`), no weight or rep range. The app shows them as Easy (Could chat), Steady (Short sentences) and Hard (Few
+    words, which counts double). Use those names with them.
   - `plan/cardioday`: `options[]` (`id`, `label`, `exId`, `sets[]` of `{min, effort, note}`) and `addon`. A plan with
     `"kind": "quick"` is a short session outside the rotation. Both are optional.
 - **`exercises/<id>.json`** (yours, except `custom-*`): `id` (the file name), `name`, `equipment` ("Plate-loaded machine",
